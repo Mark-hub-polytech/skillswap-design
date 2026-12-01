@@ -1,0 +1,12 @@
+{
+  "name": "skillswap-design",
+  "description": "Figma дизайн-жүйесі: SkillSwap платформасы",
+  "owner": { "name": "YOUR_NICK" },
+  "plugins": [
+    {
+      "name": "skillswap",
+      "source": "./plugins/skillswap",
+      "description": "SkillSwap дизайн-жүйесі: Figma-да макет жинау ережелері, компоненттер каталогы, токендер"
+    }
+  ]
+}
