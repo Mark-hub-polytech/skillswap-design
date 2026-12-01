@@ -1,4 +1,4 @@
----
+﻿---
 name: skillswap-design
 description: "v0.1.0 — SkillSwap платформасының Figma дизайн-жүйесі: компоненттер каталогы, токендер, өлшемдер, консистенттілік ережелері. Use when building any screen, form, modal, card, profile, course page, exchange/swap request or mobile layout in the SkillSwap Figma file; when choosing a component, color, size or token; when reviewing a mockup for consistency. Экран, профиль, курс карточкасы, айырбас (swap) сұрауы, форма, модал, мобильді макет жасағанда қолдан."
 ---
@@ -44,3 +44,4 @@ description: "v0.1.0 — SkillSwap платформасының Figma дизай
 2. Кілттер references/keys.md ішінен.
 3. Сборка.
 4. Скриншот және тапсырар алдында ережемен салыстыру.
+

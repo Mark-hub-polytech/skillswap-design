@@ -1,10 +1,10 @@
-# SkillSwap design plugins
+﻿# SkillSwap design plugins
 
 Claude Code скиллі: SkillSwap дизайн-жүйесімен Figma-да макет жинау.
 
 ## Орнату
 
-    /plugin marketplace add YOUR_NICK/skillswap-design
+    /plugin marketplace add Mark-hub-polytech/skillswap-design
     /plugin install skillswap@skillswap-design
 
 Орнатқаннан кейін Claude Code-ты қайта іске қос.
@@ -13,3 +13,4 @@ Claude Code скиллі: SkillSwap дизайн-жүйесімен Figma-да �
 
     /plugin marketplace update skillswap-design
     /plugin update skillswap@skillswap-design
+

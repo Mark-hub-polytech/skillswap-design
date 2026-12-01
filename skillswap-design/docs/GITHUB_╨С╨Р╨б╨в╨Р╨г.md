@@ -1,4 +1,4 @@
-# GitHub: нөлден бастап
+﻿# GitHub: нөлден бастап
 
 ## 1. Бір реттік дайындық
 1. github.com-да аккаунт аш (болса — өткізіп жібер).
@@ -23,7 +23,7 @@ Zip-ті аш, папкаға кір, терминал аш:
     git add .
     git commit -m "SkillSwap: бастапқы қаңқа"
     git branch -M main
-    git remote add origin https://github.com/YOUR_NICK/skillswap-design.git
+    git remote add origin https://github.com/Mark-hub-polytech/skillswap-design.git
     git push -u origin main
 
 Парольді сұраса: GitHub енді парольді қабылдамайды, браузер арқылы кіру терезесі шығады немесе `gh auth login` жаса.
@@ -38,3 +38,4 @@ Zip-ті аш, папкаға кір, терминал аш:
 
 ## 5. Тексеру
 Репозиторий бетін жаңарт: файлдар көрінуі керек.
+
