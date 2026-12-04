@@ -1,6 +1,6 @@
 # Компоненттер: кілттер және қасиеттер
 
-Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 24 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
+Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 25 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
 
 ## Қалай қою керек
 
@@ -39,6 +39,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 | PageDots | SET | `5dc7f368cc2cec5c983c2481ef3fe7e6e9d240a2` | 35:14 |
 | ListItem | SET | `88b85a2c8b1d46cd87d7cc69ea3e1f337a231b10` | 33:196 |
 | ProgressBar | SET | `c55280dc5d9d845946a2436b756231bf7304ec70` | 77:44 |
+| VideoPlayer | SET | `c46355af9f1ce5bf0408b241bee6d70f24455bf5` | 86:39 |
 | ReviewCard | COMPONENT | `c71c13072be50ffcbfadfa2561cd61b10bf472f7` | 34:122 |
 | ProfileCard | SET | `f27f339ef2937e654b692dd5df4adb9f22c5eee4` | 17:138 |
 | CourseCard | SET | `2294f52aa90bce0aaf5d44632c170c55105dee22` | 18:180 |
@@ -140,6 +141,14 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Қашан: Курстың/сабақтың өтілген бөлігі (Менің оқуым). Тізімде жеке қойма — ListItem Show Progress қолдан. Белгісіз жүктелу үшін Spinner.  
 - Варианттар: Value=0|5|10|…|100 (5% қадам; мәнді 5-ке дөңгелекте, мысалы 5/15 → 35)  
 - Қасиеттер: — (ені FILL қой, толтыру SCALE шектеуімен пайызды сақтайды; биіктігі `space/8`)
+
+## VideoPlayer
+
+- Key: `c46355af9f1ce5bf0408b241bee6d70f24455bf5` (SET)  
+- Node id: `86:39`  
+- Қашан: Сабақ видеосы (Сабақ экраны). Ені FILL, экран 16:9 бекітілген — биіктікті қолмен өзгертпе. Видеосыз мұқаба үшін CourseCard cover.  
+- Варианттар: State=Paused|Loading (Playing жоқ: Pause иконкасы жүйеде жоқ)  
+- Қасиеттер: Time (TEXT)="00:00 / 12:00"; ішкі `progress` (ProgressBar, Value ашық — Time-ға сай қой)
 
 ## ReviewCard
 

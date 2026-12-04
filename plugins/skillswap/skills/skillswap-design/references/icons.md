@@ -56,4 +56,4 @@ parentFrame.setExplicitVariableModeForCollection(ctx, ctx.modes.find(m => m.name
 
 ## Жоқ иконкалар
 
-Settings, Heart, Eye, Trash, Download, Share. Қажет болса, ең жақынын ұсын (мысалы, Settings орнына Actions / More не Actions / Edit) және жетпейтінін айт.
+Settings, Heart, Eye, Trash, Download, Share, Pause, Volume, Fullscreen (VideoPlayer-ге керек). Қажет болса, ең жақынын ұсын (мысалы, Settings орнына Actions / More не Actions / Edit) және жетпейтінін айт.

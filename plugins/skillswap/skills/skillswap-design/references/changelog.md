@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0
+- Жаңа компонент **VideoPlayer** (25-ші): State=Paused|Loading, экран 16:9 бекітілген (`surface/accent-subtle`), Play батырмасы `accent/default` + `size/avatar-m`, басқару жолағы: Play иконкасы, Time (Caption), ішкі ProgressBar; жеке беті және Docs. Playing күйі жоқ: Pause иконкасы жоқ.
+- Key screens: жаңа «Lesson» экраны (mobile, desktop): VideoPlayer, сабақ жоспары, курс мазмұны (desktop), бекітілген «Сабақты аяқтау».
+
 ## 0.5.1
 - ProgressBar: трек `surface/sunken` → `border/default` (21 вариант, Docs). Ақ карточкада 0% жолақ көрінбей қалатын.
 - Key screens: жаңа «Course detail · purchased» экраны (mobile, desktop): прогресс, Сабақтар тізімі, «1-сабақты бастау»; Менің оқуым тізімі соған апарады.
