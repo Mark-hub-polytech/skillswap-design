@@ -76,6 +76,7 @@ frame.setExplicitVariableModeForCollection(theme, theme.modes.find(m => m.name =
 
 | Аты | Key | px | Қайда |
 |---|---|---|---|
+| `radius/4` | `f59c3f35b09c79a83f4a7983a8fc68832695fba6` | 4 | Кіші элемент: Checkbox қорабы |
 | `radius/8` | `0a107e885c5f5f92fd4f21f13516f62dbb02f67b` | 8 | Контрол: батырма, input |
 | `radius/16` | `04ec4180c19e3e23634f9a4b43d50022b38bebe7` | 16 | Карточка |
 | `radius/24` | `7224a2fd517e12a15cc3ef428f2dee6e829009b1` | 24 | Модал, sheet, иллюстрация |
@@ -102,6 +103,7 @@ frame.setExplicitVariableModeForCollection(theme, theme.modes.find(m => m.name =
 | `size/narrow` | `5d166d0c92663becdc0120d25725226ffbe14089` | 640 | Desktop тар баған (баптаулар) |
 | `size/bubble-max` | `ce75c81444ad9eb584691b78fd854b8c520c78cc` | Mobile 280 · Desktop 480 | MessageBubble көпіршігінің ең үлкен ені (maxWidth). **Platform** коллекциясында |
 | `size/textarea-min` | `2a116ddf69253e0d0c8790ee02e8dbc73d0db704` | 96 | Textarea өрісінің ең кіші биіктігі (minHeight, 3 жол) |
+| `size/checkbox` | `df3f4b2f087c24c46412256808ed5a866eb432bc` | 20 | Checkbox қорабы |
 
 ## Platform (Mobile / Desktop)
 

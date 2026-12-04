@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.0
+- Жаңа компонент **Checkbox** (30-шы): Checked=Off|On|Indeterminate × State=Default|Hover|Disabled; Label, Show Label; ені 320 (FILL), жапсырма жолға бөлінеді; басқанда On↔Off. Жеке беті және Docs.
+- Жаңа токендер: `radius/4` = 4 (Radius), `size/checkbox` = 20 (Size).
+- Жаңа иконка **Actions / Minus** (Indeterminate үшін). Барлығы 31.
+- SKILL.md: каталогқа Checkbox; «жоқ» тізімінен checkbox алынды.
+
 ## 0.14.0
 - **Textarea:** жаңа вариант осі Rows=3|1 (12 вариант). Rows=1 — min `control/m`, padding `space/8`, бір жолдан басталып өседі. Әдепкі Rows=3, бар instance-тар өзгермейді.
 - Key screens: чат өрісі (mobile, desktop) Rows=1; mobile panel 77 px-ке қайтты, spacer `control/m`.

@@ -1,6 +1,6 @@
 # Компоненттер: кілттер және қасиеттер
 
-Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 29 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
+Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 30 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
 
 ## Қалай қою керек
 
@@ -35,6 +35,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 | SkillTag | SET | `a3fa24ed5a6b92e025ee86b40eea9313174712ac` | 8:39 |
 | StatusBadge | SET | `35287be32d1a8c707b1f9ebfed0c09437088e6c8` | 8:46 |
 | Switch | SET | `ee88aec5e7f1fc3a85d60d8455638e2927a49e7a` | 33:89 |
+| Checkbox | SET | `93b509839cb9f57d2e752adbe0054baae18242cd` | 119:51 |
 | RatingStars | SET | `a2defe81a1f24e46e9396f0f3d5eeaf3ee3dc1e2` | 34:121 |
 | Spinner | COMPONENT | `dc696ce94993b52a1cb75165159df11ccb1b884b` | 34:2 |
 | PageDots | SET | `5dc7f368cc2cec5c983c2481ef3fe7e6e9d240a2` | 35:14 |
@@ -295,3 +296,12 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Қасиеттер: Label (TEXT)="Пікір"; Value (TEXT); Placeholder (TEXT)="Пікіріңізді жазыңыз"; Helper (TEXT)="Кемінде 20 таңба"; Counter (TEXT)="78 / 500"; Show Label, Show Helper, Show Counter, Show Footer, Show Value (BOOL)=true; Show Placeholder (BOOL)=false  
 - Show Footer=false — Helper мен Counter жолын толық алып тастайды (чат өрісі). Тек Show Helper/Counter=false қойсаң, бос footer орын алып қалады.  
 - Бос өріс: Show Value=false, Show Placeholder=true, Counter="0 / 500". Жиек түстері Input-пен бірдей (border/strong, Focus — accent, Error — status/error, Success — status/success).
+
+## Checkbox
+
+- Key: `93b509839cb9f57d2e752adbe0054baae18242cd` (SET)  
+- Node id: `119:51`  
+- Қашан: Бірнеше нұсқаны таңдау (сүзгі: онлайн, деңгей, санат), келісім белгісі. Бірден күшіне енетін баптау — ListItem Switch; бір ғана таңдау — ListItem Trailing=Check. Ені FILL (компонент 320), жапсырма жолға бөлінеді; бүкіл жол басылады, min-height `control/m`.  
+- Варианттар: Checked=Off|On|Indeterminate; State=Default|Hover|Disabled. Hover — тек desktop. Басқанда On↔Off (Indeterminate → Off), CHANGE_TO, Smart Animate 0.2 с.  
+- Қасиеттер: Label (TEXT)="Онлайн сабақтар"; Show Label (BOOL)=true  
+- Қорап: `size/checkbox` (20), `radius/4`. Off — `surface/card` + `border/strong` 1.5; On/Indeterminate — `accent/default` + Actions / Check | Actions / Minus (Icon Context=OnAccent); Disabled — `surface/sunken`/`text/disabled`. Контраст (жиек/фон): Light 4.8:1, Dark 3.7:1; accent Dark 3.4:1.
