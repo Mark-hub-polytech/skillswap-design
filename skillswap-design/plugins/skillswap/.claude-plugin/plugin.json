@@ -1,8 +1,0 @@
-﻿{
-  "name": "skillswap",
-  "description": "SkillSwap дизайн-жүйесі: Figma-да макет жинау ережелері, компоненттер каталогы, токендер",
-  "version": "0.1.0",
-  "author": { "name": "Mark-hub-polytech" },
-  "keywords": ["figma", "design-system", "skillswap"]
-}
-
