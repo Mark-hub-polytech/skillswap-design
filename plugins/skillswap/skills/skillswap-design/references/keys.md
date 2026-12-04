@@ -292,5 +292,6 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Node id: `114:58`  
 - Қашан: Көп жолды мәтін — пікір, чат хабарламасы, сабақ ескертпесі, профиль сипаттамасы. Ені FILL; өріс мәтінге қарай биіктейді, ең кемі `size/textarea-min` (96, 3 жол). Бір жолды мән үшін — Input.  
 - Варианттар: State=Default|Hover|Focus|Error|Success|Disabled. Hover — тек desktop. Default → Hover (ON_HOVER), Default/Hover → Focus (ON_CLICK).  
-- Қасиеттер: Label (TEXT)="Пікір"; Value (TEXT); Placeholder (TEXT)="Пікіріңізді жазыңыз"; Helper (TEXT)="Кемінде 20 таңба"; Counter (TEXT)="78 / 500"; Show Label, Show Helper, Show Counter, Show Value (BOOL)=true; Show Placeholder (BOOL)=false  
+- Қасиеттер: Label (TEXT)="Пікір"; Value (TEXT); Placeholder (TEXT)="Пікіріңізді жазыңыз"; Helper (TEXT)="Кемінде 20 таңба"; Counter (TEXT)="78 / 500"; Show Label, Show Helper, Show Counter, Show Footer, Show Value (BOOL)=true; Show Placeholder (BOOL)=false  
+- Show Footer=false — Helper мен Counter жолын толық алып тастайды (чат өрісі). Тек Show Helper/Counter=false қойсаң, бос footer орын алып қалады.  
 - Бос өріс: Show Value=false, Show Placeholder=true, Counter="0 / 500". Жиек түстері Input-пен бірдей (border/strong, Focus — accent, Error — status/error, Success — status/success).

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.1
+- **Textarea:** жаңа қасиет Show Footer (BOOL, true) — Helper мен Counter жолын толық жасырады.
+- Key screens: «Пікір жазу», «Сабақ жоспарлау» (Ескертпе) және чат (mobile, desktop) өрістері Textarea-ға ауыстырылды.
+- SKILL.md: чат үлгісінде Textarea баптауы (Show Footer=false, батырма төменде, spacer `size/textarea-min`).
+
 ## 0.13.0
 - Жаңа компонент **Textarea** (29-шы): State=Default|Hover|Focus|Error|Success|Disabled; Label, Value, Placeholder, Helper, Counter; Show Label/Helper/Counter/Value/Placeholder. Өріс HUG, min `size/textarea-min`; жиек layout-қа кірмейді (Focus-та биіктік секірмейді). Жеке беті және Docs.
 - Жаңа токен `size/textarea-min` = 96 (Size, WIDTH_HEIGHT, `var(--size-textarea-min)`).
