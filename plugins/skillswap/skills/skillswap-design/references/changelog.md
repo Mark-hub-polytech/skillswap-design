@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.1
+- ProgressBar: трек `surface/sunken` → `border/default` (21 вариант, Docs). Ақ карточкада 0% жолақ көрінбей қалатын.
+- Key screens: жаңа «Course detail · purchased» экраны (mobile, desktop): прогресс, Сабақтар тізімі, «1-сабақты бастау»; Менің оқуым тізімі соған апарады.
+
 ## 0.5.0
 - Жаңа компонент **ProgressBar** (24-ші): Value=0…100, 5% қадам, трек `surface/sunken`, толтыру `accent/default`, биіктігі `space/8`, `radius/full`; жеке беті және Docs.
 - ListItem: жаңа `Show Progress` қасиеті (әдепкі false, бар қолданыстар өзгермейді), ішкі ProgressBar Value-і сыртқа ашық.
