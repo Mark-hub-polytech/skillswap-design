@@ -1,6 +1,6 @@
 # Компоненттер: кілттер және қасиеттер
 
-Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 26 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
+Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 28 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
 
 ## Қалай қою керек
 
@@ -41,6 +41,8 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 | ProgressBar | SET | `c55280dc5d9d845946a2436b756231bf7304ec70` | 77:44 |
 | VideoPlayer | SET | `c46355af9f1ce5bf0408b241bee6d70f24455bf5` | 86:39 |
 | MessageBubble | SET | `a9e69d52acade4452801df8dd949c073990de482` | 99:5064 |
+| DatePicker | COMPONENT | `2f4b66fd73978e2076e29dbff0b0fb5cc76065ec` | 110:26 |
+| DateCell | SET | `80d548564d28b6c4306e44b729115c5048e6cb83` | 110:21 |
 | ReviewCard | COMPONENT | `c71c13072be50ffcbfadfa2561cd61b10bf472f7` | 34:122 |
 | ProfileCard | SET | `f27f339ef2937e654b692dd5df4adb9f22c5eee4` | 17:138 |
 | CourseCard | SET | `2294f52aa90bce0aaf5d44632c170c55105dee22` | 18:180 |
@@ -264,3 +266,20 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Қашан: Чат диалогындағы хабарлама. Incoming — сол жақта (surface/card + border/default), Outgoing — оң жақта (accent/default, text/on-accent). Ені FILL қой: көпіршік мәтінге сай кішірейеді, ең үлкен ені `size/bubble-max` (Platform: Mobile 280, Desktop 480).  
 - Варианттар: Direction=Incoming|Outgoing  
 - Қасиеттер: Text (TEXT); Time (TEXT)
+
+## DatePicker
+
+- Key: `2f4b66fd73978e2076e29dbff0b0fb5cc76065ec` (COMPONENT)  
+- Node id: `110:26`  
+- Қашан: Ай күнтізбесінен күн таңдау (сабақ жоспарлау). Ені FILL (mobile 328, ұяшық 44×44; desktop ұяшық биіктігі 40). Апта дүйсенбіден басталады (Дс…Жс).  
+- Қасиеттер: Month (TEXT)="Желтоқсан 2026"  
+- Ішінде: header (prev — Arrows / Chevron Left, next — Arrows / Chevron Right, басу аймағы `control/m`), weekdays, days (5 апта × 7 DateCell). Басқа айға: Month мәтінін және әр DateCell-дің Day/State-ін өзгерт; 6 апталық айға бір қатар қос (week 5 клоны).
+
+## DateCell
+
+- Key: `80d548564d28b6c4306e44b729115c5048e6cb83` (SET)  
+- Node id: `110:21`  
+- Қашан: Тек DatePicker ішінде. Бір күнтізбеде бір Selected.  
+- Варианттар: State=Default|Hover|Today|Selected|Disabled|Empty. Hover — тек desktop. Default → Hover (ON_HOVER), Default/Hover/Today → Selected (ON_CLICK), CHANGE_TO, Smart Animate 0.2 с.  
+- Қасиеттер: Day (TEXT)="5"  
+- Түстер: Selected — `accent/default` + `text/on-accent`; Today — `accent/default` жиек + `text/accent`; Hover — `accent/subtle`; Disabled — `text/disabled`; Empty — мәтінсіз.

@@ -1,6 +1,6 @@
 ---
 name: skillswap-design
-description: "v0.10.1 — SkillSwap платформасының Figma дизайн-жүйесі: 26 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+description: "v0.11.0 — SkillSwap платформасының Figma дизайн-жүйесі: 28 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, DatePicker, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
 ---
 # SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
@@ -13,7 +13,7 @@ description: "v0.10.1 — SkillSwap платформасының Figma диза�
 |---|---|---|
 | references/keys.md | 23 компоненттің key-і, қасиеттері, варианттары, импорт коды | Компонент қойғанда |
 | references/tokens.md | Түс, шегініс, радиус, өлшем, мәтін стилі, мода, key-лер | Түс, өлшем, шегініс бергенде |
-| references/icons.md | 29 иконка, key-лер, түс беру ережесі | Иконка қойғанда |
+| references/icons.md | 30 иконка, key-лер, түс беру ережесі | Иконка қойғанда |
 | references/changelog.md | Нұсқалар тарихы | Жаңа нұсқа жазғанда |
 
 ## Темір ережелер
@@ -42,7 +42,8 @@ description: "v0.10.1 — SkillSwap платформасының Figma диза�
 | Қосу-өшіру баптау | ListItem (Switch On/Off) | Leading=Icon |
 | Тізім жолы (баптау, хабарландыру, чат, төлем әдісі) | ListItem | Trailing=Chevron / None / Check / Dot |
 | Рейтинг | RatingStars | Value=5 |
-| Күн / уақыт таңдау | ListItem (Leading=Icon: Learning / Calendar не Clock) | таңдалғаны Trailing=Check, қалғаны None |
+| Күн таңдау (күнтізбе) | DatePicker | Month; ішінде DateCell State=Today / Selected / Disabled, ені FILL |
+| 2–3 жақын күн не уақыт таңдау | ListItem (Leading=Icon: Learning / Calendar не Clock) | таңдалғаны Trailing=Check, қалғаны None |
 | Чат хабарламасы | MessageBubble | Direction=Incoming / Outgoing, ені FILL |
 | Сабақ видеосы | VideoPlayer | State=Paused (Playing, Loading), ені FILL |
 | Курс прогресі | ListItem (Show Progress=true) не ProgressBar | Value=0…100, 5% қадам |
@@ -74,7 +75,7 @@ description: "v0.10.1 — SkillSwap платформасының Figma диза�
 
 **Чат диалогы:** Header (Show Back, Action Icon = Learning / Calendar — сабақ жоспарлау) → content (gap `space/8`): күн бөлгіші (Caption, `text/secondary`, ортада) + MessageBubble (FILL). Хабар жазу жолағы — «Бекітілген төменгі панель» үлгісімен: Input M (Show Label/Helper=false) FILL + Button Primary M «Жіберу» (Icon Right = Actions / Send); spacer биіктігі `control/m`. Desktop: Chats экранының `chat-pane` бағаны FILL, ішінде header (Avatar S + H3 + Secondary «Сабақ жоспарлау»), messages, composer. Көп жолды өріс жоқ — уақытша бір жолды Input.
 
-**Сабақ жоспарлау (күн мен уақыт таңдау):** DatePicker жоқ, сондықтан бөлімдерге бөлінген ListItem тізімі. Баптаулар үлгісі: бөлім тақырыбы (КІММЕН, КҮН, УАҚЫТ, ФОРМАТ) → ListItem. Кіммен: Leading=Avatar. Күн: Learning / Calendar, 3 жақын күн, Subtitle «Ертең». Уақыт: Learning / Clock, «18:00 – 18:45» (сызықша U+2013). Таңдалғаны — Trailing=Check, қалғаны — None (радиотоп сияқты: бір бөлімде бір Check). Формат: Trailing=Switch On. Ескертпе: Input (Show Placeholder=true). Mobile-да «Жоспарлау» батырмасы бекітілген төменгі панельде, desktop-та карточка соңында (Ghost «Бас тарту» + Primary). Нәтиже: ResultState Success, Body-да күн, уақыт және адам.
+**Сабақ жоспарлау (күн мен уақыт таңдау):** күнді кең ауқымнан таңдау керек болса — DatePicker (бір Selected, өткен күндер Disabled, бүгін Today); 2–3 жақын күн болса — бөлімдерге бөлінген ListItem тізімі. Баптаулар үлгісі: бөлім тақырыбы (КІММЕН, КҮН, УАҚЫТ, ФОРМАТ) → ListItem. Кіммен: Leading=Avatar. Күн: Learning / Calendar, 3 жақын күн, Subtitle «Ертең». Уақыт: Learning / Clock, «18:00 – 18:45» (сызықша U+2013). Таңдалғаны — Trailing=Check, қалғаны — None (радиотоп сияқты: бір бөлімде бір Check). Формат: Trailing=Switch On. Ескертпе: Input (Show Placeholder=true). Mobile-да «Жоспарлау» батырмасы бекітілген төменгі панельде, desktop-та карточка соңында (Ghost «Бас тарту» + Primary). Нәтиже: ResultState Success, Body-да күн, уақыт және адам.
 
 **Модал:** экранның көшірмесінің үстіне scrim (`text/primary`, 50% мөлдірлік, absolute, бүкіл экран) және Modal instance (absolute). Overlay параметрлері plugin API-да оқуға ғана, сондықтан жеке экран жасалады.
 

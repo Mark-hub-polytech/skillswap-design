@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.0
+- Жаңа компоненттер **DatePicker** (Month; 5×7 тор, апта дүйсенбіден) және **DateCell** (State=Default|Hover|Today|Selected|Disabled|Empty, Day); ұяшық басу аймағы `control/m`; жеке беті және Docs. Барлығы 28 компонент.
+- Жаңа иконка **Arrows / Chevron Left** (Chevron Right айнасы). Барлығы 30.
+- SKILL.md: каталогқа «Күн таңдау (күнтізбе)» жолы; «Сабақ жоспарлау» үлгісінде DatePicker пен ListItem тізімін қашан қолдану.
+
 ## 0.10.1
 - SKILL.md: «Сабақ жоспарлау» үлгісі (күн мен уақыт ListItem тізімімен: Calendar/Clock, Trailing=Check таңдалғаны) және каталогқа «Күн / уақыт таңдау» жолы.
 - Key screens: Schedule lesson және Lesson scheduled (mobile, desktop); чаттан «Сабақ жоспарлау» арқылы өту.

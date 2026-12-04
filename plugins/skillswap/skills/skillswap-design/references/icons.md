@@ -1,6 +1,6 @@
 # Иконкалар
 
-Иконкалар жеке пак емес: сол файлдағы **Icons** бетінде (fileKey `wovPgJOJ5aBCrXk2lVTO3q`). Барлығы 29 дана, әрқайсысы бөлек COMPONENT.
+Иконкалар жеке пак емес: сол файлдағы **Icons** бетінде (fileKey `wovPgJOJ5aBCrXk2lVTO3q`). Барлығы 30 дана, әрқайсысы бөлек COMPONENT.
 
 ## Атау форматы
 
@@ -28,6 +28,7 @@ parentFrame.setExplicitVariableModeForCollection(ctx, ctx.modes.find(m => m.name
 | Аты | Key |
 |---|---|
 | Arrows / Chevron Right | `db5eab22f4875890ffdce99dec54dac66053a245` |
+| Arrows / Chevron Left | `a2d8e4b2c948a33f853b8093a7d99a143ace647f` |
 | Arrows / Arrow Left | `48c7584144e9d27490d4ea9916799cb97adb4524` |
 | Arrows / Swap | `1c8f7f94fc4096193849fc78303bb54f9fe444f6` |
 | Actions / Close | `5d40e57a93f46dc88692a7aaceb1136abced7e65` |
