@@ -1,6 +1,6 @@
 ---
 name: skillswap-design
-description: "v0.9.0 — SkillSwap платформасының Figma дизайн-жүйесі: 26 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+description: "v0.10.0 — SkillSwap платформасының Figma дизайн-жүйесі: 26 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
 ---
 # SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
@@ -35,7 +35,7 @@ description: "v0.9.0 — SkillSwap платформасының Figma дизай
 |---|---|---|
 | Экранның басты әрекеті | Button | Variant=Primary, Size=M (формада L) |
 | Қосымша әрекет / үшінші деңгей | Button | Secondary / Ghost |
-| Мәтін енгізу, іздеу | Input | Size=M, State=Default (қате — Error, қабылданды — Success) |
+| Мәтін енгізу, іздеу | Input | Size=M, State=Default (қате — Error, қабылданды — Success); бос өрісте Show Placeholder=true, Show Value=false |
 | Адам бейнесі | Avatar | Size=M, Type=Initials |
 | Дағды белгісі | SkillTag | Teach (үйретемін), Learn (үйренемін), Neutral |
 | Swap сұрауының күйі | StatusBadge | Pending / Accepted / Declined |

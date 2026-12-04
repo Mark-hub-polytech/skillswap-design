@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.10.0
+- **Input:** енгізілген мән енді `text/primary` (бұрын placeholder сияқты сұр еді). Жаңа қасиеттер: Placeholder (TEXT), Show Value (BOOL, true), Show Placeholder (BOOL, false); `placeholder` қабаты `text/secondary` (Disabled-та `text/disabled`). NavBar іздеу өрісі мен экрандардағы бос өрістер placeholder күйіне ауыстырылды.
+- **VideoPlayer:** басқару иконкалары `control/m` басу аймағына оралды (mobile 44, desktop 40); жолақ padding-і `space/4`, биіктігі сол күйі.
+- **`size/bubble-max`** Size коллекциясынан Platform коллекциясына көшті: Mobile 280, Desktop 480. Key өзгерді: `ce75c81444ad9eb584691b78fd854b8c520c78cc`.
+- Key screens: «Менің оқуым» гитара курсы 2 / 12 (15%) көрсетеді; экрандар орналасуы ретке келтірілді; prototype байланыстары толықтырылды (TabBar, NavBar, артқа, карточкалар).
+
 ## 0.9.0
 - Жаңа компонент **MessageBubble** (26-шы): Direction=Incoming|Outgoing, Text, Time; көпіршік HUG + `maxWidth` = `size/bubble-max`, «құйрық» бұрышы radius/8; жеке беті және Docs.
 - Жаңа токен `size/bubble-max` = 280 (Size, WIDTH_HEIGHT, `var(--size-bubble-max)`).

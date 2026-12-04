@@ -69,7 +69,8 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Node id: `7:66`  
 - Қашан: Бір жолды мәтін енгізу. Іздеу өрісі: Show Label=false, Show Helper=false, Show Icon Left=true + Actions / Search. Success — мән қабылданды (промокод, тексерілген код): жиек пен helper `status/success`, helper мәтінін өзің жаз.  
 - Варианттар: Size=M|L; State=Default|Focus|Error|Success|Disabled|Hover  
-- Қасиеттер: Label (TEXT)="Label"; Value (TEXT)="Placeholder"; Helper (TEXT)="Helper text"; Show Label (BOOL)=true; Show Helper (BOOL)=true; Show Icon Left (BOOL)=false; Icon Left (SWAP)=Form / Mail
+- Қасиеттер: Label (TEXT)="Label"; Value (TEXT)="Placeholder"; Helper (TEXT)="Helper text"; Show Label (BOOL)=true; Show Helper (BOOL)=true; Show Icon Left (BOOL)=false; Icon Left (SWAP)=Form / Mail; Placeholder (TEXT)="Іздеу"; Show Value (BOOL)=true; Show Placeholder (BOOL)=false  
+- Мән мен placeholder: Value — енгізілген мән, `text/primary`. Бос өріс: Show Value=false, Show Placeholder=true, мәтінді Placeholder-ге жаз (`text/secondary`). Placeholder мәтінін Value-ге жазба: ол енгізілген мән сияқты қара көрінеді.
 
 ## Avatar
 
@@ -149,7 +150,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Node id: `86:39`  
 - Қашан: Сабақ видеосы (Сабақ экраны). Ені FILL, экран 16:9 бекітілген — биіктікті қолмен өзгертпе. Видеосыз мұқаба үшін CourseCard cover.  
 - Экран фоны `surface/sunken`. Dark-та Play батырмасы мен фон контрасты 2,7:1 (Light 5,19:1); батырманы ақ Play белгісі таныстырады (5,7:1), WCAG 1.4.11 бойынша жеткілікті.  
-- Варианттар: State=Paused|Playing|Loading. Paused ↔ Playing басқанда ауысады (компонент ішінде ON_CLICK → CHANGE_TO, Smart Animate 0.2 с). Playing-те ортада батырма жоқ, басқаруда Learning / Pause. Басқару жолағы: Play/Pause, Time, progress, Actions / Volume, Actions / Fullscreen (иконкалар 20 px; mobile тап-зонасы 44-тен аз — ашық мәселе).  
+- Варианттар: State=Paused|Playing|Loading. Paused ↔ Playing басқанда ауысады (компонент ішінде ON_CLICK → CHANGE_TO, Smart Animate 0.2 с). Playing-те ортада батырма жоқ, басқаруда Learning / Pause. Басқару жолағы: Play/Pause, Time, progress, Actions / Volume, Actions / Fullscreen (иконка 20 px, әрқайсысы `control/m` өлшемді басу аймағында: `play-button`/`pause-button`, `volume-button`, `fullscreen-button` — mobile 44, desktop 40).  
 - Қасиеттер: Time (TEXT)="00:00 / 12:00"; ішкі `progress` (ProgressBar, Value ашық — Time-ға сай қой)
 
 ## ReviewCard
@@ -260,6 +261,6 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 
 - Key: `a9e69d52acade4452801df8dd949c073990de482` (SET)  
 - Node id: `99:5064`  
-- Қашан: Чат диалогындағы хабарлама. Incoming — сол жақта (surface/card + border/default), Outgoing — оң жақта (accent/default, text/on-accent). Ені FILL қой: көпіршік мәтінге сай кішірейеді, ең үлкен ені `size/bubble-max`.  
+- Қашан: Чат диалогындағы хабарлама. Incoming — сол жақта (surface/card + border/default), Outgoing — оң жақта (accent/default, text/on-accent). Ені FILL қой: көпіршік мәтінге сай кішірейеді, ең үлкен ені `size/bubble-max` (Platform: Mobile 280, Desktop 480).  
 - Варианттар: Direction=Incoming|Outgoing  
 - Қасиеттер: Text (TEXT); Time (TEXT)

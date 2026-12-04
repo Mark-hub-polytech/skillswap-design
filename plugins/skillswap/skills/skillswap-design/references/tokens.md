@@ -100,7 +100,7 @@ frame.setExplicitVariableModeForCollection(theme, theme.modes.find(m => m.name =
 | `size/aside` | `21d5e4258d8e71285fad8335923db15daff287a6` | 376 | Desktop оң жақ сатып алу/тапсырыс панелі |
 | `size/form` | `d3049f6a5a096246e08d893b329e3da378946d85` | 400 | Desktop кіру формасы, диалог |
 | `size/narrow` | `5d166d0c92663becdc0120d25725226ffbe14089` | 640 | Desktop тар баған (баптаулар) |
-| `size/bubble-max` | `da132e05bbfad7a609df1139b8bc50cd3f881a69` | 280 | MessageBubble көпіршігінің ең үлкен ені (maxWidth) |
+| `size/bubble-max` | `ce75c81444ad9eb584691b78fd854b8c520c78cc` | Mobile 280 · Desktop 480 | MessageBubble көпіршігінің ең үлкен ені (maxWidth). **Platform** коллекциясында |
 
 ## Platform (Mobile / Desktop)
 
