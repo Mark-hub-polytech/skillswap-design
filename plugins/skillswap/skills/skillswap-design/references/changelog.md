@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.1
+- SKILL.md: «Сабақ жоспарлау» үлгісі (күн мен уақыт ListItem тізімімен: Calendar/Clock, Trailing=Check таңдалғаны) және каталогқа «Күн / уақыт таңдау» жолы.
+- Key screens: Schedule lesson және Lesson scheduled (mobile, desktop); чаттан «Сабақ жоспарлау» арқылы өту.
+
 ## 0.10.0
 - **Input:** енгізілген мән енді `text/primary` (бұрын placeholder сияқты сұр еді). Жаңа қасиеттер: Placeholder (TEXT), Show Value (BOOL, true), Show Placeholder (BOOL, false); `placeholder` қабаты `text/secondary` (Disabled-та `text/disabled`). NavBar іздеу өрісі мен экрандардағы бос өрістер placeholder күйіне ауыстырылды.
 - **VideoPlayer:** басқару иконкалары `control/m` басу аймағына оралды (mobile 44, desktop 40); жолақ padding-і `space/4`, биіктігі сол күйі.
