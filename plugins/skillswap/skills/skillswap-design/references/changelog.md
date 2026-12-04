@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.0
+- **Radio:** жаңа қасиеттер Icon (SWAP, Nav / Shop), Show Icon, Description, Show Description (әдепкі өшік — бар instance-тар өзгермейді).
+- Key screens: Checkout (mobile, desktop) төлем әдістері ListItem орнына Radio тобы (иконкамен, Visa — «Мерзімі 08/28»).
+
 ## 0.17.0
 - Жаңа компонент **Radio** (32-ші): Selected=Off|On × State=Default|Hover|Disabled; Label, Show Label; ені 320 (FILL), жапсырма жолға бөлінеді; басқанда Off→On. Жеке беті және Docs.
 - Жаңа токен `size/radio-dot` = 8 (Size). `size/checkbox` енді Radio шеңберіне де қолданылады.

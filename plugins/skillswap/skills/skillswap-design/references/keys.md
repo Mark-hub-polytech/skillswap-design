@@ -323,5 +323,6 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Node id: `125:25`  
 - Қашан: Топтан бір ғана нұсқа (төлем әдісі, сабақ форматы, деңгей), 2–5 нұсқа, бәрі көрініп тұрады. Бірнеше таңдау — Checkbox; тізім жолында — ListItem Trailing=Check. Ені FILL (компонент 320), жапсырма жолға бөлінеді; бүкіл жол басылады, min-height `control/m`.  
 - Варианттар: Selected=Off|On; State=Default|Hover|Disabled. Hover — тек desktop. Off → On (ON_CLICK), hover CHANGE_TO, Smart Animate 0.2 с. Топтағы басқа нұсқаны экранда өзің Off ет (prototype оны автоматты өшірмейді).  
-- Қасиеттер: Label (TEXT)="Visa •••• 4242"; Show Label (BOOL)=true  
+- Қасиеттер: Label (TEXT)="Visa •••• 4242"; Show Label (BOOL)=true; Icon (SWAP)=Nav / Shop; Show Icon (BOOL)=false; Description (TEXT)="Мерзімі 08/28"; Show Description (BOOL)=false  
+- Icon: `size/icon-circle` шеңбер, `accent/subtle` (Disabled — `surface/sunken`), Icon Context=Accent. Description — Body/S, `text/secondary`, Label астында.  
 - Шеңбер: `size/checkbox` (20), `radius/full`, жиек 1.5. Off — `surface/card` + `border/strong`; On — `accent/default` жиек + dot (`size/radio-dot` 8, `accent/default`); Hover — `accent/subtle` фон; Disabled — `surface/sunken` + `border/default`, dot `text/disabled`.
