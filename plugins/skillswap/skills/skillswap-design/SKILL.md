@@ -1,6 +1,6 @@
 ---
 name: skillswap-design
-description: "v0.6.1 — SkillSwap платформасының Figma дизайн-жүйесі: 25 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+description: "v0.7.0 — SkillSwap платформасының Figma дизайн-жүйесі: 25 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
 ---
 # SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
@@ -13,7 +13,7 @@ description: "v0.6.1 — SkillSwap платформасының Figma дизай
 |---|---|---|
 | references/keys.md | 23 компоненттің key-і, қасиеттері, варианттары, импорт коды | Компонент қойғанда |
 | references/tokens.md | Түс, шегініс, радиус, өлшем, мәтін стилі, мода, key-лер | Түс, өлшем, шегініс бергенде |
-| references/icons.md | 26 иконка, key-лер, түс беру ережесі | Иконка қойғанда |
+| references/icons.md | 27 иконка, key-лер, түс беру ережесі | Иконка қойғанда |
 | references/changelog.md | Нұсқалар тарихы | Жаңа нұсқа жазғанда |
 
 ## Темір ережелер
@@ -42,7 +42,7 @@ description: "v0.6.1 — SkillSwap платформасының Figma дизай
 | Қосу-өшіру баптау | ListItem (Switch On/Off) | Leading=Icon |
 | Тізім жолы (баптау, хабарландыру, чат, төлем әдісі) | ListItem | Trailing=Chevron / None / Check / Dot |
 | Рейтинг | RatingStars | Value=5 |
-| Сабақ видеосы | VideoPlayer | State=Paused, ені FILL |
+| Сабақ видеосы | VideoPlayer | State=Paused (Playing, Loading), ені FILL |
 | Курс прогресі | ListItem (Show Progress=true) не ProgressBar | Value=0…100, 5% қадам |
 | Пікір | ReviewCard | — |
 | Адам карточкасы | ProfileCard | State=Default |
@@ -60,7 +60,7 @@ description: "v0.6.1 — SkillSwap платформасының Figma дизай
 
 ## Жүйеде жоқ нәрсе
 
-Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: көп жолды мәтін өрісі (textarea), checkbox, radio, dropdown/select, кесте, toast, чаттың ішкі диалог экраны, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye/Pause иконкалары (сондықтан VideoPlayer-де Playing күйі жоқ).
+Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: көп жолды мәтін өрісі (textarea), checkbox, radio, dropdown/select, кесте, toast, чаттың ішкі диалог экраны, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye/Volume/Fullscreen иконкалары.
 
 ## Экран құрылымы
 

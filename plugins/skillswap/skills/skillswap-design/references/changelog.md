@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0
+- Жаңа иконка **Learning / Pause** (27-ші): Play-мен бір стиль, outline 1.5, 24×24, `icon/color`.
+- VideoPlayer: жаңа `State=Playing` (ортада батырма жоқ, басқаруда Pause); Paused ↔ Playing ауысуы компонент ішінде.
+
 ## 0.6.1
 - VideoPlayer: экран фоны `surface/accent-subtle` → `surface/sunken`. Dark-та Play батырмасының фонмен контрасты 1,92:1 → 2,7:1 (Light 5,19:1); ақ Play белгісі мен батырма 5,7:1.
 
