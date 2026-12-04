@@ -1,6 +1,6 @@
 # Иконкалар
 
-Иконкалар жеке пак емес: сол файлдағы **Icons** бетінде (fileKey `wovPgJOJ5aBCrXk2lVTO3q`). Барлығы 27 дана, әрқайсысы бөлек COMPONENT.
+Иконкалар жеке пак емес: сол файлдағы **Icons** бетінде (fileKey `wovPgJOJ5aBCrXk2lVTO3q`). Барлығы 29 дана, әрқайсысы бөлек COMPONENT.
 
 ## Атау форматы
 
@@ -38,6 +38,8 @@ parentFrame.setExplicitVariableModeForCollection(ctx, ctx.modes.find(m => m.name
 | Actions / Edit | `5c088abe3e37f6a45753450a77a92e2ca8f31513` |
 | Actions / Send | `0651a41d3b11744e641db054cd88168670953cd4` |
 | Actions / More | `db24744abca72b9942da6ba833da02670966ce0d` |
+| Actions / Volume | `305b21ed354f2066f93cd5a00302fe16323f409c` |
+| Actions / Fullscreen | `54febb9cbcc1d91ca6592a17a9c48f8759f25d02` |
 | Social / User | `7ca658866224de5f975459313e9b80dc9d532493` |
 | Social / Users | `b37cc719d5fb06669d1b506e459c84d8f5326901` |
 | Social / Message | `d3312d1bc673babc2ee0648b5da032d5b623bc53` |
@@ -57,4 +59,4 @@ parentFrame.setExplicitVariableModeForCollection(ctx, ctx.modes.find(m => m.name
 
 ## Жоқ иконкалар
 
-Settings, Heart, Eye, Trash, Download, Share, Volume, Fullscreen. Қажет болса, ең жақынын ұсын (мысалы, Settings орнына Actions / More не Actions / Edit) және жетпейтінін айт.
+Settings, Heart, Eye, Trash, Download, Share. Қажет болса, ең жақынын ұсын (мысалы, Settings орнына Actions / More не Actions / Edit) және жетпейтінін айт.

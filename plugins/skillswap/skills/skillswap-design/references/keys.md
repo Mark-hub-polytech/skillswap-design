@@ -148,7 +148,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Node id: `86:39`  
 - Қашан: Сабақ видеосы (Сабақ экраны). Ені FILL, экран 16:9 бекітілген — биіктікті қолмен өзгертпе. Видеосыз мұқаба үшін CourseCard cover.  
 - Экран фоны `surface/sunken`. Dark-та Play батырмасы мен фон контрасты 2,7:1 (Light 5,19:1); батырманы ақ Play белгісі таныстырады (5,7:1), WCAG 1.4.11 бойынша жеткілікті.  
-- Варианттар: State=Paused|Playing|Loading. Paused ↔ Playing басқанда ауысады (компонент ішінде ON_CLICK → CHANGE_TO, Smart Animate 0.2 с). Playing-те ортада батырма жоқ, басқаруда Learning / Pause.  
+- Варианттар: State=Paused|Playing|Loading. Paused ↔ Playing басқанда ауысады (компонент ішінде ON_CLICK → CHANGE_TO, Smart Animate 0.2 с). Playing-те ортада батырма жоқ, басқаруда Learning / Pause. Басқару жолағы: Play/Pause, Time, progress, Actions / Volume, Actions / Fullscreen (иконкалар 20 px; mobile тап-зонасы 44-тен аз — ашық мәселе).  
 - Қасиеттер: Time (TEXT)="00:00 / 12:00"; ішкі `progress` (ProgressBar, Value ашық — Time-ға сай қой)
 
 ## ReviewCard

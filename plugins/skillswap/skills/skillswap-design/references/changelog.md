@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0
+- Жаңа иконкалар **Actions / Volume**, **Actions / Fullscreen** (28-29): outline 1.5, дөңгелек ұштар, 24×24, `icon/color`.
+- VideoPlayer: басқару жолағына Volume және Fullscreen қосылды (үш вариантта).
+- Ескерту: вектор жолын `vectorPaths` арқылы ауыстырғанда `strokeCap` NONE-ге түседі — ROUND-ты қайта қой.
+
 ## 0.7.0
 - Жаңа иконка **Learning / Pause** (27-ші): Play-мен бір стиль, outline 1.5, 24×24, `icon/color`.
 - VideoPlayer: жаңа `State=Playing` (ортада батырма жоқ, басқаруда Pause); Paused ↔ Playing ауысуы компонент ішінде.
