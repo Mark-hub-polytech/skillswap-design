@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.0
+- Жаңа компонент **Textarea** (29-шы): State=Default|Hover|Focus|Error|Success|Disabled; Label, Value, Placeholder, Helper, Counter; Show Label/Helper/Counter/Value/Placeholder. Өріс HUG, min `size/textarea-min`; жиек layout-қа кірмейді (Focus-та биіктік секірмейді). Жеке беті және Docs.
+- Жаңа токен `size/textarea-min` = 96 (Size, WIDTH_HEIGHT, `var(--size-textarea-min)`).
+- **Input:** `placeholder` қабаты енді өріс енін толтырады (бұрын 143 px-ке бекітілген еді, ұзын placeholder қиылатын).
+- SKILL.md: каталогқа Textarea; «жоқ» тізімінен textarea алынды; чат үлгісінде көп жолды өріс.
+
 ## 0.12.0
 - **DatePicker** енді COMPONENT_SET: Surface=Card|None. None — фонсыз, жиексіз, padding 0 (карточка ішінде). Key өзгерді: `82ddeb44d3a13cbfaf9499f91ec272e27eeec28f` (бұрынғы `2f4b66fd…` — енді Surface=Card варианты).
 - Key screens: «Сабақ жоспарлау» экрандарында күн тізімі DatePicker-мен ауыстырылды (mobile — Card, desktop — None).

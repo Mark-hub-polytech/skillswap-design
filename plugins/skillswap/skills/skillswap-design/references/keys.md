@@ -1,6 +1,6 @@
 # Компоненттер: кілттер және қасиеттер
 
-Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 28 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
+Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 29 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
 
 ## Қалай қою керек
 
@@ -30,6 +30,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 |---|---|---|---|
 | Button | SET | `4aa080f94830bbdd0146ea9cdb6621461c89d5bf` | 6:134 |
 | Input | SET | `5a856ff14780976849e2b24891e4d5271b6ec80f` | 7:66 |
+| Textarea | SET | `a08d170dd6ff626af6acdda0b20dff27ca637842` | 114:58 |
 | Avatar | SET | `4cf4d1e37668a36162c05fd279295f5015923abc` | 8:20 |
 | SkillTag | SET | `a3fa24ed5a6b92e025ee86b40eea9313174712ac` | 8:39 |
 | StatusBadge | SET | `35287be32d1a8c707b1f9ebfed0c09437088e6c8` | 8:46 |
@@ -284,3 +285,12 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Варианттар: State=Default|Hover|Today|Selected|Disabled|Empty. Hover — тек desktop. Default → Hover (ON_HOVER), Default/Hover/Today → Selected (ON_CLICK), CHANGE_TO, Smart Animate 0.2 с.  
 - Қасиеттер: Day (TEXT)="5"  
 - Түстер: Selected — `accent/default` + `text/on-accent`; Today — `accent/default` жиек + `text/accent`; Hover — `accent/subtle`; Disabled — `text/disabled`; Empty — мәтінсіз.
+
+## Textarea
+
+- Key: `a08d170dd6ff626af6acdda0b20dff27ca637842` (SET)  
+- Node id: `114:58`  
+- Қашан: Көп жолды мәтін — пікір, чат хабарламасы, сабақ ескертпесі, профиль сипаттамасы. Ені FILL; өріс мәтінге қарай биіктейді, ең кемі `size/textarea-min` (96, 3 жол). Бір жолды мән үшін — Input.  
+- Варианттар: State=Default|Hover|Focus|Error|Success|Disabled. Hover — тек desktop. Default → Hover (ON_HOVER), Default/Hover → Focus (ON_CLICK).  
+- Қасиеттер: Label (TEXT)="Пікір"; Value (TEXT); Placeholder (TEXT)="Пікіріңізді жазыңыз"; Helper (TEXT)="Кемінде 20 таңба"; Counter (TEXT)="78 / 500"; Show Label, Show Helper, Show Counter, Show Value (BOOL)=true; Show Placeholder (BOOL)=false  
+- Бос өріс: Show Value=false, Show Placeholder=true, Counter="0 / 500". Жиек түстері Input-пен бірдей (border/strong, Focus — accent, Error — status/error, Success — status/success).

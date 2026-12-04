@@ -1,6 +1,6 @@
 ---
 name: skillswap-design
-description: "v0.12.0 — SkillSwap платформасының Figma дизайн-жүйесі: 28 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, DatePicker, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+description: "v0.13.0 — SkillSwap платформасының Figma дизайн-жүйесі: 29 компонент (Button, Input, Textarea, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, DatePicker, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
 ---
 # SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
@@ -36,6 +36,7 @@ description: "v0.12.0 — SkillSwap платформасының Figma диза�
 | Экранның басты әрекеті | Button | Variant=Primary, Size=M (формада L) |
 | Қосымша әрекет / үшінші деңгей | Button | Secondary / Ghost |
 | Мәтін енгізу, іздеу | Input | Size=M, State=Default (қате — Error, қабылданды — Success); бос өрісте Show Placeholder=true, Show Value=false |
+| Көп жолды мәтін (пікір, хабарлама, ескертпе) | Textarea | State=Default; бос өрісте Show Placeholder=true, Show Value=false |
 | Адам бейнесі | Avatar | Size=M, Type=Initials |
 | Дағды белгісі | SkillTag | Teach (үйретемін), Learn (үйренемін), Neutral |
 | Swap сұрауының күйі | StatusBadge | Pending / Accepted / Declined |
@@ -63,7 +64,7 @@ description: "v0.12.0 — SkillSwap платформасының Figma диза�
 
 ## Жүйеде жоқ нәрсе
 
-Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: көп жолды мәтін өрісі (textarea), checkbox, radio, dropdown/select, кесте, toast, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye иконкалары.
+Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: checkbox, radio, dropdown/select, кесте, toast, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye иконкалары.
 
 ## Экран құрылымы
 
@@ -73,7 +74,7 @@ description: "v0.12.0 — SkillSwap платформасының Figma диза�
 
 **Бекітілген төменгі панель (mobile: Сатып алу, Checkout, Жіберу):** түбірлік фрейм биіктігі 800 FIXED, `clipsContent=true`, `overflowDirection="VERTICAL"` (контент Hug, вьюпорт ішінде айналады). Панель түбірдің **соңғы** баласы: `layoutPositioning="ABSOLUTE"`, ені экранға тең, `y = 800 − биіктігі`, `constraints={horizontal:"STRETCH", vertical:"MAX"}`, ал түбірге `numberOfFixedChildren = 1`. Панельдің орнына ағымда `buy-bar-spacer` қой: auto-layout, `fills=[]`, padding top/bottom `layout/page-padding`, ішінде биіктігі `control/l` мөлдір тіктөртбұрыш. Spacer болмаса, айналдыру соңында соңғы блокты панель жабады. Canvas-та тек 800 px көрінеді, толық айналым Present режимінде. TabBar-ы бар негізгі экрандарда бұл үлгіні қолданба: оларда Hug ережесі қалады.
 
-**Чат диалогы:** Header (Show Back, Action Icon = Learning / Calendar — сабақ жоспарлау) → content (gap `space/8`): күн бөлгіші (Caption, `text/secondary`, ортада) + MessageBubble (FILL). Хабар жазу жолағы — «Бекітілген төменгі панель» үлгісімен: Input M (Show Label/Helper=false) FILL + Button Primary M «Жіберу» (Icon Right = Actions / Send); spacer биіктігі `control/m`. Desktop: Chats экранының `chat-pane` бағаны FILL, ішінде header (Avatar S + H3 + Secondary «Сабақ жоспарлау»), messages, composer. Көп жолды өріс жоқ — уақытша бір жолды Input.
+**Чат диалогы:** Header (Show Back, Action Icon = Learning / Calendar — сабақ жоспарлау) → content (gap `space/8`): күн бөлгіші (Caption, `text/secondary`, ортада) + MessageBubble (FILL). Хабар жазу жолағы — «Бекітілген төменгі панель» үлгісімен: Input M (Show Label/Helper=false) FILL + Button Primary M «Жіберу» (Icon Right = Actions / Send); spacer биіктігі `control/m`. Desktop: Chats экранының `chat-pane` бағаны FILL, ішінде header (Avatar S + H3 + Secondary «Сабақ жоспарлау»), messages, composer. Хабар өрісін көп жолды етуге болады: Textarea (Show Label/Helper/Counter=false, Show Placeholder=true).
 
 **Сабақ жоспарлау (күн мен уақыт таңдау):** күнді кең ауқымнан таңдау керек болса — DatePicker (бір Selected, өткен күндер Disabled, бүгін Today); 2–3 жақын күн болса — бөлімдерге бөлінген ListItem тізімі. Баптаулар үлгісі: бөлім тақырыбы (КІММЕН, КҮН, УАҚЫТ, ФОРМАТ) → ListItem. Кіммен: Leading=Avatar. Күн: Learning / Calendar, 3 жақын күн, Subtitle «Ертең». Уақыт: Learning / Clock, «18:00 – 18:45» (сызықша U+2013). Таңдалғаны — Trailing=Check, қалғаны — None (радиотоп сияқты: бір бөлімде бір Check). Формат: Trailing=Switch On. Ескертпе: Input (Show Placeholder=true). Mobile-да «Жоспарлау» батырмасы бекітілген төменгі панельде, desktop-та карточка соңында (Ghost «Бас тарту» + Primary). Нәтиже: ResultState Success, Body-да күн, уақыт және адам.
 

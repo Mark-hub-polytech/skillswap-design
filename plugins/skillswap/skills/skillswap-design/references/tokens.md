@@ -101,6 +101,7 @@ frame.setExplicitVariableModeForCollection(theme, theme.modes.find(m => m.name =
 | `size/form` | `d3049f6a5a096246e08d893b329e3da378946d85` | 400 | Desktop кіру формасы, диалог |
 | `size/narrow` | `5d166d0c92663becdc0120d25725226ffbe14089` | 640 | Desktop тар баған (баптаулар) |
 | `size/bubble-max` | `ce75c81444ad9eb584691b78fd854b8c520c78cc` | Mobile 280 · Desktop 480 | MessageBubble көпіршігінің ең үлкен ені (maxWidth). **Platform** коллекциясында |
+| `size/textarea-min` | `2a116ddf69253e0d0c8790ee02e8dbc73d0db704` | 96 | Textarea өрісінің ең кіші биіктігі (minHeight, 3 жол) |
 
 ## Platform (Mobile / Desktop)
 
