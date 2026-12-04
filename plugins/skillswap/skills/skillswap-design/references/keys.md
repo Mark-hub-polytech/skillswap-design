@@ -1,6 +1,6 @@
 # Компоненттер: кілттер және қасиеттер
 
-Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 25 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
+Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 26 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
 
 ## Қалай қою керек
 
@@ -40,6 +40,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 | ListItem | SET | `88b85a2c8b1d46cd87d7cc69ea3e1f337a231b10` | 33:196 |
 | ProgressBar | SET | `c55280dc5d9d845946a2436b756231bf7304ec70` | 77:44 |
 | VideoPlayer | SET | `c46355af9f1ce5bf0408b241bee6d70f24455bf5` | 86:39 |
+| MessageBubble | SET | `a9e69d52acade4452801df8dd949c073990de482` | 99:5064 |
 | ReviewCard | COMPONENT | `c71c13072be50ffcbfadfa2561cd61b10bf472f7` | 34:122 |
 | ProfileCard | SET | `f27f339ef2937e654b692dd5df4adb9f22c5eee4` | 17:138 |
 | CourseCard | SET | `2294f52aa90bce0aaf5d44632c170c55105dee22` | 18:180 |
@@ -254,3 +255,11 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Қашан: Онбординг слайды. PageDots-пен бірге.  
 - Варианттар: —  
 - Қасиеттер: Title (TEXT); Body (TEXT); Icon (SWAP)
+
+## MessageBubble
+
+- Key: `a9e69d52acade4452801df8dd949c073990de482` (SET)  
+- Node id: `99:5064`  
+- Қашан: Чат диалогындағы хабарлама. Incoming — сол жақта (surface/card + border/default), Outgoing — оң жақта (accent/default, text/on-accent). Ені FILL қой: көпіршік мәтінге сай кішірейеді, ең үлкен ені `size/bubble-max`.  
+- Варианттар: Direction=Incoming|Outgoing  
+- Қасиеттер: Text (TEXT); Time (TEXT)

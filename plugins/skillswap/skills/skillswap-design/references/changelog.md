@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0
+- Жаңа компонент **MessageBubble** (26-шы): Direction=Incoming|Outgoing, Text, Time; көпіршік HUG + `maxWidth` = `size/bubble-max`, «құйрық» бұрышы radius/8; жеке беті және Docs.
+- Жаңа токен `size/bubble-max` = 280 (Size, WIDTH_HEIGHT, `var(--size-bubble-max)`).
+- Key screens: жаңа «Chat dialog» (mobile, desktop); Chats тізімінен Мади Серік диалогына өту; чат тізімдеріндегі аватар әріптері түзетілді.
+- SKILL.md: «Чат диалогы» құрылым үлгісі; «жоқ» тізімінен чат диалогы алынды.
+
 ## 0.8.0
 - Жаңа иконкалар **Actions / Volume**, **Actions / Fullscreen** (28-29): outline 1.5, дөңгелек ұштар, 24×24, `icon/color`.
 - VideoPlayer: басқару жолағына Volume және Fullscreen қосылды (үш вариантта).

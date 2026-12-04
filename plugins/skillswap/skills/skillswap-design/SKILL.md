@@ -1,6 +1,6 @@
 ---
 name: skillswap-design
-description: "v0.8.0 — SkillSwap платформасының Figma дизайн-жүйесі: 25 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+description: "v0.9.0 — SkillSwap платформасының Figma дизайн-жүйесі: 26 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
 ---
 # SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
@@ -42,6 +42,7 @@ description: "v0.8.0 — SkillSwap платформасының Figma дизай
 | Қосу-өшіру баптау | ListItem (Switch On/Off) | Leading=Icon |
 | Тізім жолы (баптау, хабарландыру, чат, төлем әдісі) | ListItem | Trailing=Chevron / None / Check / Dot |
 | Рейтинг | RatingStars | Value=5 |
+| Чат хабарламасы | MessageBubble | Direction=Incoming / Outgoing, ені FILL |
 | Сабақ видеосы | VideoPlayer | State=Paused (Playing, Loading), ені FILL |
 | Курс прогресі | ListItem (Show Progress=true) не ProgressBar | Value=0…100, 5% қадам |
 | Пікір | ReviewCard | — |
@@ -60,7 +61,7 @@ description: "v0.8.0 — SkillSwap платформасының Figma дизай
 
 ## Жүйеде жоқ нәрсе
 
-Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: көп жолды мәтін өрісі (textarea), checkbox, radio, dropdown/select, кесте, toast, чаттың ішкі диалог экраны, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye иконкалары.
+Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: көп жолды мәтін өрісі (textarea), checkbox, radio, dropdown/select, кесте, toast, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye иконкалары.
 
 ## Экран құрылымы
 
@@ -69,6 +70,8 @@ description: "v0.8.0 — SkillSwap платформасының Figma дизай
 **Desktop (1440):** түбірлік фрейм (Light, Desktop) → NavBar (FILL) → main (padding `layout/page-padding`) → content (ені `size/content-max` = 1200, gap `space/24`). Бүйір панель `size/sidebar`, оң жақ панель `size/aside`, кіру формасы `size/form`, тар баған `size/narrow`. Карточкаларды қатарға FILL ені және `space/24` gap-пен қой.
 
 **Бекітілген төменгі панель (mobile: Сатып алу, Checkout, Жіберу):** түбірлік фрейм биіктігі 800 FIXED, `clipsContent=true`, `overflowDirection="VERTICAL"` (контент Hug, вьюпорт ішінде айналады). Панель түбірдің **соңғы** баласы: `layoutPositioning="ABSOLUTE"`, ені экранға тең, `y = 800 − биіктігі`, `constraints={horizontal:"STRETCH", vertical:"MAX"}`, ал түбірге `numberOfFixedChildren = 1`. Панельдің орнына ағымда `buy-bar-spacer` қой: auto-layout, `fills=[]`, padding top/bottom `layout/page-padding`, ішінде биіктігі `control/l` мөлдір тіктөртбұрыш. Spacer болмаса, айналдыру соңында соңғы блокты панель жабады. Canvas-та тек 800 px көрінеді, толық айналым Present режимінде. TabBar-ы бар негізгі экрандарда бұл үлгіні қолданба: оларда Hug ережесі қалады.
+
+**Чат диалогы:** Header (Show Back, Action Icon = Learning / Calendar — сабақ жоспарлау) → content (gap `space/8`): күн бөлгіші (Caption, `text/secondary`, ортада) + MessageBubble (FILL). Хабар жазу жолағы — «Бекітілген төменгі панель» үлгісімен: Input M (Show Label/Helper=false) FILL + Button Primary M «Жіберу» (Icon Right = Actions / Send); spacer биіктігі `control/m`. Desktop: Chats экранының `chat-pane` бағаны FILL, ішінде header (Avatar S + H3 + Secondary «Сабақ жоспарлау»), messages, composer. Көп жолды өріс жоқ — уақытша бір жолды Input.
 
 **Модал:** экранның көшірмесінің үстіне scrim (`text/primary`, 50% мөлдірлік, absolute, бүкіл экран) және Modal instance (absolute). Overlay параметрлері plugin API-да оқуға ғана, сондықтан жеке экран жасалады.
 
