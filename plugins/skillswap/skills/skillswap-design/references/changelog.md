@@ -1,5 +1,16 @@
-﻿# Changelog
+# Changelog
+
+## 0.3.0
+- Desktop нұсқасы: NavBar, NavLink, `size/content-max`, `size/sidebar`, `size/aside`, `size/form`, `size/narrow` токендері.
+- Hover/Pressed анимациясы компоненттерде (Button, Input, ProfileCard, CourseCard, NavLink), `Elevation/*` effect стильдері.
+- 23 компонент: ListItem, Switch, ResultState, Spinner, RatingStars, ReviewCard, PageDots, OnboardingSlide, SegmentedControl қосылды.
+- Platform: `control/m`, `control/l`, `layout/page-padding`, `layout/card-padding`.
+- Icon Context коллекциясы: иконка түсі мода арқылы (Success, Error модалары қосылды).
+- Контраст түзетулері: Dark `accent/hover`, `status/error-subtle`, жаңа `border/strong`.
+- Тазалау: қолданылмайтын токендер мен 2 иконка өшірілді. Әр компоненттің жеке беті және құжаттамасы бар.
+
+## 0.2.0
+- Компоненттер: Button, Input, Avatar, SkillTag, StatusBadge, карточкалар, TabBar, Header, Modal.
 
 ## 0.1.0
-- Бастапқы қаңқа: ережелер, каталог жобасы. Кілттер әлі жоқ.
-
+- Бастапқы қаңқа: ережелер, каталог жобасы.

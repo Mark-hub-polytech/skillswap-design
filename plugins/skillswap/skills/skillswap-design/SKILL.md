@@ -1,47 +1,97 @@
-﻿---
-name: skillswap-design
-description: "v0.1.0 — SkillSwap платформасының Figma дизайн-жүйесі: компоненттер каталогы, токендер, өлшемдер, консистенттілік ережелері. Use when building any screen, form, modal, card, profile, course page, exchange/swap request or mobile layout in the SkillSwap Figma file; when choosing a component, color, size or token; when reviewing a mockup for consistency. Экран, профиль, курс карточкасы, айырбас (swap) сұрауы, форма, модал, мобильді макет жасағанда қолдан."
 ---
-# SkillSwap дизайн-жүйесі — макетті қалай жинау керек
+name: skillswap-design
+description: "v0.3.0 — SkillSwap платформасының Figma дизайн-жүйесі: 23 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+---
+# SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
-Өнім: дағдыларды айырбастау және курс сату платформасы (қара docs/PRODUCT.md).
-Файл-көзі: SkillSwap Design System, fileKey `ВСТАВЬТЕ_FILE_KEY` (Figma-да жүйе жасалған соң толтырылады).
+Өнім: дағдыларды айырбастау (гитара ↔ ағылшын) және курс сату. Негізгі экрандар мен қолданушылар: `docs/PRODUCT.md`.
+Файл-көзі: **SkillSwap Design System**, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Кітапхана жарияланған және макет файлында қосулы болуы керек (Assets → Libraries). Иконкалар да сол файлда (Icons беті).
 
-## Скилл қалай құрылған
+## Скилл құрылымы
+
 | Справочник | Ішінде | Қашан ашу |
 |---|---|---|
-| references/keys.md | компонент кілттері мен қасиеттері | сборка скрипті жазғанда |
-| references/tokens.md | айнымалылар, модалар, мәтін стильдері | бояғанда, шегініс қойғанда |
-| references/icons.md | иконка аттары мен кілттері | иконка керек болғанда |
-| references/changelog.md | нұсқалар тарихы | жаңа нұсқа жазғанда |
+| references/keys.md | 23 компоненттің key-і, қасиеттері, варианттары, импорт коды | Компонент қойғанда |
+| references/tokens.md | Түс, шегініс, радиус, өлшем, мәтін стилі, мода, key-лер | Түс, өлшем, шегініс бергенде |
+| references/icons.md | 26 иконка, key-лер, түс беру ережесі | Иконка қойғанда |
+| references/changelog.md | Нұсқалар тарихы | Жаңа нұсқа жазғанда |
 
 ## Темір ережелер
-1. Алдымен жүйенің компоненттері. Жүйеде бар нәрсе тек содан алынады.
-2. Инстанстарды detach жасама. Күй жетпесе — айт, өзің сызба.
-3. Шикі мән жоқ. Түс, шегініс, радиус — тек айнымалылар. Мәтін — тек стильдер.
-4. Тема мен платформа — түбірлік фреймдегі мода, бөлек макет емес.
-5. Иконкалар тек пактан, бір стильде (outline 1.5).
-6. Бір жолда — бір өлшемді контролдар.
-7. Интерфейс 3 тілде (RU / ҚАЗ / EN): жапсырмалар ұзын болуы мүмкін, тексер.
 
-## Каталог: не қашан алу (жоба, кейін нақтыланады)
+1. **Алдымен жүйе компоненті.** Жүйеде бар нәрсені `keys.md` key-імен импорттап instance ет. Фреймнен компонентті қайта сызба.
+2. **Detach жасама.** Күй не вариант жетпесе, мұны айт және ең жақынын ұсын.
+3. **Шикі мән жоқ.** Түс тек Theme айнымалысымен. Шегініс/gap `space/*` не `layout/*`. Радиус `radius/*`. Өлшем `size/*` не `control/*`. Мәтін тек стильмен (Heading, Body, Label, Caption).
+4. **Тема мен платформа — мода.** Түбірлік фреймге Theme (Light/Dark) және Platform (Mobile/Desktop) модасын қой. Бөлек Dark не Desktop макет жасама. Icon Context модасын компоненттер өзі қояды.
+5. **Иконка тек Icons бетінен**, `Категория / Аты`, бір стиль. Түсін қолмен берме (icons.md).
+6. **Бір қатарда бір өлшемді контрол.** Mobile-да Button/Input M = 44, формаларда L = 52. Desktop-та M = 40, L = 48. Биіктік Platform модасынан келеді.
+7. **Тап-зона ≥ 44 (mobile).** SkillTag 24 px, сондықтан оны таңдалатын чип ретінде қолдансаң, мұны ескерт (ашық мәселе).
+8. **Hover тек desktop.** Hover күйі Mobile макетте қолданылмайды.
+9. **Мәтін қимайды.** Қазақша/орысша мәтін ұзын болады: мәтін жолдарға бөлінуі керек. Баға мен сан бөлінбейтін бос орынмен (U+00A0): `5\u00A0000\u00A0₸`.
+10. **sandbox пен Archive беттері үлгі емес.** Олардан компонент алма.
+
+## Каталог: не қашан алу
+
 | Тапсырма | Компонент | Әдепкі |
 |---|---|---|
-| Экранның басты әрекеті | Button, Variant=Primary | Size=M |
-| Қосымша әрекет | Button, Variant=Secondary | Size=M |
-| Мәтін енгізу | Input | Size=M |
-| Пайдаланушы карточкасы | ProfileCard | — |
-| Курс карточкасы | CourseCard | — |
-| Дағды белгісі (guitar, English) | SkillTag | — |
-| Айырбас сұрауы | SwapRequestCard | State=Pending |
-| Экран тақырыбы | Heading | — |
+| Экранның басты әрекеті | Button | Variant=Primary, Size=M (формада L) |
+| Қосымша әрекет / үшінші деңгей | Button | Secondary / Ghost |
+| Мәтін енгізу, іздеу | Input | Size=M, State=Default |
+| Адам бейнесі | Avatar | Size=M, Type=Initials |
+| Дағды белгісі | SkillTag | Teach (үйретемін), Learn (үйренемін), Neutral |
+| Swap сұрауының күйі | StatusBadge | Pending / Accepted / Declined |
+| Қосу-өшіру баптау | ListItem (Switch On/Off) | Leading=Icon |
+| Тізім жолы (баптау, хабарландыру, чат, төлем әдісі) | ListItem | Trailing=Chevron / None / Check / Dot |
+| Рейтинг | RatingStars | Value=5 |
+| Пікір | ReviewCard | — |
+| Адам карточкасы | ProfileCard | State=Default |
+| Курс карточкасы | CourseCard | State=Default |
+| Swap сұрауы | SwapRequestCard | Status, Direction |
+| Екі бөлімді ауыстыру | SegmentedControl | Selected=First |
+| Mobile негізгі навигация | TabBar | Active=… |
+| Mobile экран тақырыбы | Header | Show Back=true |
+| Desktop навигация | NavBar | Active=… |
+| Растау / хабарлама | Modal | Layout=Dialog |
+| Таңдау, форма (төменнен) | Modal | Layout=Sheet |
+| Толық экранды нәтиже (сәтті, қате, жүктелу) | ResultState | Type=Success / Error / Loading |
+| Онбординг | OnboardingSlide + PageDots | Step=1…3 |
+| Жүктелу индикаторы | Spinner (ResultState ішінде) | — |
 
 ## Жүйеде жоқ нәрсе
-Жетпейтін компонентті фреймнен жинама. Не жетпейтінін айтып, ең жақынын ұсын.
+
+Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: көп жолды мәтін өрісі (textarea), checkbox, radio, dropdown/select, кесте, toast, чаттың ішкі диалог экраны, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye иконкалары.
+
+## Экран құрылымы
+
+**Mobile (360):** түбірлік фрейм (Light, Mobile) → Header → content (padding `layout/page-padding`, gap `space/16`) → TabBar (негізгі экрандар). Ұзын контентте content биіктігін **Hug** ет (Fill емес), әйтпесе контент қиылады.
+
+**Desktop (1440):** түбірлік фрейм (Light, Desktop) → NavBar (FILL) → main (padding `layout/page-padding`) → content (ені `size/content-max` = 1200, gap `space/24`). Бүйір панель `size/sidebar`, оң жақ панель `size/aside`, кіру формасы `size/form`, тар баған `size/narrow`. Карточкаларды қатарға FILL ені және `space/24` gap-пен қой.
+
+**Модал:** экранның көшірмесінің үстіне scrim (`text/primary`, 50% мөлдірлік, absolute, бүкіл экран) және Modal instance (absolute). Overlay параметрлері plugin API-да оқуға ғана, сондықтан жеке экран жасалады.
+
+**Нәтиже/жүктелу:** ResultState-тың Title/Body мәтінін әрбір instance-та өзің орнат (әдепкі мән барлық вариантқа ортақ).
+
+## Prototype және анимация
+
+- Hover/Pressed анимациясы компоненттің ішінде (Button, Input, ProfileCard, CourseCard, NavLink): `ON_HOVER`/`ON_PRESS` → `CHANGE_TO`, Smart Animate 0.2 с. Экрандарда қайта жазба.
+- Экранға байланыс: `node.setReactionsAsync([{trigger:{type:"ON_CLICK"}, actions:[{type:"NODE", destinationId, navigation:"NAVIGATE", transition:{type:"SMART_ANIMATE", easing:{type:"EASE_IN_AND_OUT"}, duration:0.3}, preserveScrollPosition:false}]}])`.
+- Loading экраны: триггер `{type:"AFTER_TIMEOUT", timeout:2}`.
+- Экранның өзіне өзі сілтеме жасауға болмайды (Figma қабылдамайды).
+- Батырманы атына емес, ішіндегі `label` мәтініне қарап тап (nested instance-тарда ат бірдей).
+
+## Figma API нюанстары (тәжірибеден)
+
+- `resize()` sizing mode-ты FIXED-ке қайтарады. Auto-layout компонентте `resize` кейін `primaryAxisSizingMode = "AUTO"` қой.
+- `figma.createAutoLayout()` әдепкіде ақ fill береді. Fill керек емес болса `fills = []`.
+- Variant ішіндегі `clone()` жиынтыққа түспейді. Клонды `componentSet.appendChild()` қылып, қасиет байланыстарын (`componentPropertyReferences`) қайта орнат.
+- Жасырын (visible=false) instance ішкі қабаттарын `findAll` көрсетпейді. Иконкаларды түсті мода арқылы бер.
+- Hug ата-анадағы `FILL` балалар биіктікті 800/900-де қатырады. Ұзын экранда контентті Hug ет.
+- Бір скрипттегі қате барлық өзгерісті кері қайтарады (транзакция).
+- Экранда мәтін қасиеттерін `Object.keys(inst.componentProperties).find(k => k.startsWith("Label#"))` арқылы тап.
 
 ## Жұмыс тәртібі
-1. Ережелер мен каталог осы жерден.
-2. Кілттер references/keys.md ішінен.
-3. Сборка.
-4. Скриншот және тапсырар алдында ережемен салыстыру.
 
+1. Экран түрін таңда (mobile/desktop), түбірлік фреймге Theme және Platform модасын қой.
+2. Каталогтан компонентті ал, key-ін `keys.md` ішінен тап, импорттап instance ет.
+3. Түс/өлшем/шегіністі `tokens.md` айнымалыларымен бер, мәтінді стильмен.
+4. Жинап біткен соң скриншот ал, шикі мән мен detach жоқ екенін тексер, ұзын мәтінмен және Dark режимінде көр.
+5. Prototype керек болса, байланыстар мен hover-ді жоғарыдағы ережемен орнат.
