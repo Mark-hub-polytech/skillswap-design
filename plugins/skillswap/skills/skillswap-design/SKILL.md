@@ -1,6 +1,6 @@
 ---
 name: skillswap-design
-description: "v0.4.0 — SkillSwap платформасының Figma дизайн-жүйесі: 23 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+description: "v0.5.0 — SkillSwap платформасының Figma дизайн-жүйесі: 24 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
 ---
 # SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
@@ -42,6 +42,7 @@ description: "v0.4.0 — SkillSwap платформасының Figma дизай
 | Қосу-өшіру баптау | ListItem (Switch On/Off) | Leading=Icon |
 | Тізім жолы (баптау, хабарландыру, чат, төлем әдісі) | ListItem | Trailing=Chevron / None / Check / Dot |
 | Рейтинг | RatingStars | Value=5 |
+| Курс прогресі | ListItem (Show Progress=true) не ProgressBar | Value=0…100, 5% қадам |
 | Пікір | ReviewCard | — |
 | Адам карточкасы | ProfileCard | State=Default |
 | Курс карточкасы | CourseCard | State=Default |
@@ -89,6 +90,8 @@ description: "v0.4.0 — SkillSwap платформасының Figma дизай
 - Hug ата-анадағы `FILL` балалар биіктікті 800/900-де қатырады. Ұзын экранда контентті Hug ет.
 - `scrollBehavior` қасиеті plugin API-да жоқ: бекітуді тек `numberOfFixedChildren` береді, ол түбірдің соңғы N баласына әсер етеді.
 - Бір скрипттегі қате барлық өзгерісті кері қайтарады (транзакция).
+- **Кітапхана файлының өзінде** (fileKey `wovPgJOJ5aBCrXk2lVTO3q`) `importComponent…ByKeyAsync` жергілікті компонентті емес, оның жарияланған көшірмесін әкеледі: жарияланбаған жаңа қасиеттер көрінбейді. Онда жергілікті node id-мен ал (`getNodeByIdAsync`), не бар экраннан клондап ал. Басқа файлдарда key-мен импорт дұрыс.
+- Жасырын балалар `findOne`/`findAll`-да көрінбейді: ProgressBar Value=0-де `fill` жасырын.
 - Экранда мәтін қасиеттерін `Object.keys(inst.componentProperties).find(k => k.startsWith("Label#"))` арқылы тап.
 
 ## Жұмыс тәртібі

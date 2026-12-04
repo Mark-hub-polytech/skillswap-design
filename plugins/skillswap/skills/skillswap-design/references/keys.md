@@ -1,6 +1,6 @@
 # Компоненттер: кілттер және қасиеттер
 
-Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 23 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
+Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 24 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
 
 ## Қалай қою керек
 
@@ -38,6 +38,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 | Spinner | COMPONENT | `dc696ce94993b52a1cb75165159df11ccb1b884b` | 34:2 |
 | PageDots | SET | `5dc7f368cc2cec5c983c2481ef3fe7e6e9d240a2` | 35:14 |
 | ListItem | SET | `88b85a2c8b1d46cd87d7cc69ea3e1f337a231b10` | 33:196 |
+| ProgressBar | SET | `c55280dc5d9d845946a2436b756231bf7304ec70` | 77:44 |
 | ReviewCard | COMPONENT | `c71c13072be50ffcbfadfa2561cd61b10bf472f7` | 34:122 |
 | ProfileCard | SET | `f27f339ef2937e654b692dd5df4adb9f22c5eee4` | 17:138 |
 | CourseCard | SET | `2294f52aa90bce0aaf5d44632c170c55105dee22` | 18:180 |
@@ -130,7 +131,15 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Node id: `33:196`  
 - Қашан: Баптау, хабарландыру, чат, төлем әдісі. Chevron — өту, Switch — баптау, Check — таңдалған, Dot — оқылмаған.  
 - Варианттар: Leading=Icon|Avatar; Trailing=None|Chevron|Switch On|Switch Off|Check|Dot  
-- Қасиеттер: Title (TEXT)="Тақырып"; Subtitle (TEXT)="Қосымша сипаттама"; Show Subtitle (BOOL)=true; Icon (SWAP)=Social / Bell (тек Leading=Icon)
+- Қасиеттер: Title (TEXT)="Тақырып"; Subtitle (TEXT)="Қосымша сипаттама"; Show Subtitle (BOOL)=true; Icon (SWAP)=Social / Bell (тек Leading=Icon); Show Progress (BOOL)=false — subtitle астында ProgressBar, оның Value-і ListItem instance-ында ашық (nested `progress` instance: `setProperties({Value:"40"})`)
+
+## ProgressBar
+
+- Key: `c55280dc5d9d845946a2436b756231bf7304ec70` (SET)  
+- Node id: `77:44`  
+- Қашан: Курстың/сабақтың өтілген бөлігі (Менің оқуым). Тізімде жеке қойма — ListItem Show Progress қолдан. Белгісіз жүктелу үшін Spinner.  
+- Варианттар: Value=0|5|10|…|100 (5% қадам; мәнді 5-ке дөңгелекте, мысалы 5/15 → 35)  
+- Қасиеттер: — (ені FILL қой, толтыру SCALE шектеуімен пайызды сақтайды; биіктігі `space/8`)
 
 ## ReviewCard
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0
+- Жаңа компонент **ProgressBar** (24-ші): Value=0…100, 5% қадам, трек `surface/sunken`, толтыру `accent/default`, биіктігі `space/8`, `radius/full`; жеке беті және Docs.
+- ListItem: жаңа `Show Progress` қасиеті (әдепкі false, бар қолданыстар өзгермейді), ішкі ProgressBar Value-і сыртқа ашық.
+- Key screens: жаңа «Менің оқуым» экраны (mobile, desktop), прогресспен; Payment success «Курсты бастау» соған апарады; Каталог ↔ Менің оқуым ауысуы.
+- SKILL.md: кітапхана файлының ішінде key-мен импорт жарияланған көшірмені әкелетіні туралы ескерту.
+
 ## 0.4.0
 - Input: жаңа `State=Success` варианты (M, L). Жиек пен helper `status/success`, Light/Dark екеуінде тексерілді. Күйлер қатары: Default, Hover, Focus, Error, Success, Disabled.
 - Key screens: Checkout (mobile, desktop) промокод өрісі Success күйінде. Mobile Checkout бекітілген төменгі панельге көшірілді.
