@@ -1,6 +1,6 @@
 ---
 name: skillswap-design
-description: "v0.16.0 — SkillSwap платформасының Figma дизайн-жүйесі: 31 компонент (Button, Input, Textarea, Checkbox, Toast, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, DatePicker, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+description: "v0.16.1 — SkillSwap платформасының Figma дизайн-жүйесі: 31 компонент (Button, Input, Textarea, Checkbox, Toast, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, DatePicker, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
 ---
 # SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
@@ -13,7 +13,7 @@ description: "v0.16.0 — SkillSwap платформасының Figma диза�
 |---|---|---|
 | references/keys.md | 23 компоненттің key-і, қасиеттері, варианттары, импорт коды | Компонент қойғанда |
 | references/tokens.md | Түс, шегініс, радиус, өлшем, мәтін стилі, мода, key-лер | Түс, өлшем, шегініс бергенде |
-| references/icons.md | 31 иконка, key-лер, түс беру ережесі | Иконка қойғанда |
+| references/icons.md | 32 иконка, key-лер, түс беру ережесі | Иконка қойғанда |
 | references/changelog.md | Нұсқалар тарихы | Жаңа нұсқа жазғанда |
 
 ## Темір ережелер

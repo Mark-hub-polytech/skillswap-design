@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.1
+- Жаңа иконка **Actions / Alert** (шеңбер + леп белгісі). Барлығы 32.
+- **Toast:** Error түрінде иконка Actions / Close орнына Actions / Alert (жабу батырмасымен шатаспайды).
+
 ## 0.16.0
 - Жаңа компонент **Toast** (31-ші): Type=Success|Error|Info; Message, Action, Show Action, Show Close; ені 328 (FILL), хабар жолға бөлінеді; Elevation/Card hover көлеңкесі. Жеке беті және Docs.
 - SKILL.md: каталогқа Toast; «жоқ» тізімінен toast алынды.
