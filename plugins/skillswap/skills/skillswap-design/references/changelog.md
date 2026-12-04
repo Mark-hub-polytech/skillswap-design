@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.17.0
+- Жаңа компонент **Radio** (32-ші): Selected=Off|On × State=Default|Hover|Disabled; Label, Show Label; ені 320 (FILL), жапсырма жолға бөлінеді; басқанда Off→On. Жеке беті және Docs.
+- Жаңа токен `size/radio-dot` = 8 (Size). `size/checkbox` енді Radio шеңберіне де қолданылады.
+- SKILL.md: каталогқа Radio; «жоқ» тізімінен radio алынды.
+- Key screens: чатта хабар жіберу қатесі (Toast Error, «Қайталау») және жіберілген күй экрандары (mobile, desktop).
+
 ## 0.16.1
 - Жаңа иконка **Actions / Alert** (шеңбер + леп белгісі). Барлығы 32.
 - **Toast:** Error түрінде иконка Actions / Close орнына Actions / Alert (жабу батырмасымен шатаспайды).

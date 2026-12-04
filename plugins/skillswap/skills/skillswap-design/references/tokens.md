@@ -103,7 +103,8 @@ frame.setExplicitVariableModeForCollection(theme, theme.modes.find(m => m.name =
 | `size/narrow` | `5d166d0c92663becdc0120d25725226ffbe14089` | 640 | Desktop тар баған (баптаулар) |
 | `size/bubble-max` | `ce75c81444ad9eb584691b78fd854b8c520c78cc` | Mobile 280 · Desktop 480 | MessageBubble көпіршігінің ең үлкен ені (maxWidth). **Platform** коллекциясында |
 | `size/textarea-min` | `2a116ddf69253e0d0c8790ee02e8dbc73d0db704` | 96 | Textarea өрісінің ең кіші биіктігі (minHeight, 3 жол) |
-| `size/checkbox` | `df3f4b2f087c24c46412256808ed5a866eb432bc` | 20 | Checkbox қорабы |
+| `size/checkbox` | `df3f4b2f087c24c46412256808ed5a866eb432bc` | 20 | Checkbox қорабы, Radio шеңбері |
+| `size/radio-dot` | `334bdce430b12217aec0f9106ff593b9aafabb36` | 8 | Radio ішкі нүктесі |
 
 ## Platform (Mobile / Desktop)
 

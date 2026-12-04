@@ -1,6 +1,6 @@
 # Компоненттер: кілттер және қасиеттер
 
-Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 31 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
+Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 32 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
 
 ## Қалай қою керек
 
@@ -36,6 +36,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 | StatusBadge | SET | `35287be32d1a8c707b1f9ebfed0c09437088e6c8` | 8:46 |
 | Switch | SET | `ee88aec5e7f1fc3a85d60d8455638e2927a49e7a` | 33:89 |
 | Checkbox | SET | `93b509839cb9f57d2e752adbe0054baae18242cd` | 119:51 |
+| Radio | SET | `b11fe40b75f76cb0723b7ce5145bf0584dc06f9c` | 125:25 |
 | RatingStars | SET | `a2defe81a1f24e46e9396f0f3d5eeaf3ee3dc1e2` | 34:121 |
 | Spinner | COMPONENT | `dc696ce94993b52a1cb75165159df11ccb1b884b` | 34:2 |
 | PageDots | SET | `5dc7f368cc2cec5c983c2481ef3fe7e6e9d240a2` | 35:14 |
@@ -315,3 +316,12 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Варианттар: Type=Success|Error|Info  
 - Қасиеттер: Message (TEXT)="Сабақ жоспарланды"; Action (TEXT)="Болдырмау"; Show Action (BOOL)=true; Show Close (BOOL)=true  
 - Анатомия: icon (`size/avatar-s` шеңбер: `status/success-subtle` | `status/error-subtle` | `accent/subtle`; Icon Context Success | Error | Accent; Actions / Check | Actions / Alert | Social / Bell) → Message (Body/S, жолға бөлінеді) → Action (Label/M, `text/accent`) → close (Actions / Close, басу аймағы `control/m`). Фон `surface/card`, `border/default`, `radius/16`, көлеңке Elevation/Card hover.  
+
+## Radio
+
+- Key: `b11fe40b75f76cb0723b7ce5145bf0584dc06f9c` (SET)  
+- Node id: `125:25`  
+- Қашан: Топтан бір ғана нұсқа (төлем әдісі, сабақ форматы, деңгей), 2–5 нұсқа, бәрі көрініп тұрады. Бірнеше таңдау — Checkbox; тізім жолында — ListItem Trailing=Check. Ені FILL (компонент 320), жапсырма жолға бөлінеді; бүкіл жол басылады, min-height `control/m`.  
+- Варианттар: Selected=Off|On; State=Default|Hover|Disabled. Hover — тек desktop. Off → On (ON_CLICK), hover CHANGE_TO, Smart Animate 0.2 с. Топтағы басқа нұсқаны экранда өзің Off ет (prototype оны автоматты өшірмейді).  
+- Қасиеттер: Label (TEXT)="Visa •••• 4242"; Show Label (BOOL)=true  
+- Шеңбер: `size/checkbox` (20), `radius/full`, жиек 1.5. Off — `surface/card` + `border/strong`; On — `accent/default` жиек + dot (`size/radio-dot` 8, `accent/default`); Hover — `accent/subtle` фон; Disabled — `surface/sunken` + `border/default`, dot `text/disabled`.

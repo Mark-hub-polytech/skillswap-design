@@ -1,6 +1,6 @@
 ---
 name: skillswap-design
-description: "v0.16.1 — SkillSwap платформасының Figma дизайн-жүйесі: 31 компонент (Button, Input, Textarea, Checkbox, Toast, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, DatePicker, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+description: "v0.17.0 — SkillSwap платформасының Figma дизайн-жүйесі: 32 компонент (Button, Input, Textarea, Checkbox, Radio, Toast, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, DatePicker, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
 ---
 # SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
@@ -41,6 +41,7 @@ description: "v0.16.1 — SkillSwap платформасының Figma диза�
 | Дағды белгісі | SkillTag | Teach (үйретемін), Learn (үйренемін), Neutral |
 | Swap сұрауының күйі | StatusBadge | Pending / Accepted / Declined |
 | Бірнеше нұсқаны таңдау (сүзгі, келісім) | Checkbox | Checked=Off/On (жартылай — Indeterminate), State=Default; ені FILL |
+| Топтан бір нұсқа таңдау (төлем әдісі, формат), 2–5 нұсқа | Radio | Selected=On (біреуі) / Off, State=Default; ені FILL |
 | Қосу-өшіру баптау | ListItem (Switch On/Off) | Leading=Icon |
 | Тізім жолы (баптау, хабарландыру, чат, төлем әдісі) | ListItem | Trailing=Chevron / None / Check / Dot |
 | Рейтинг | RatingStars | Value=5 |
@@ -66,7 +67,7 @@ description: "v0.16.1 — SkillSwap платформасының Figma диза�
 
 ## Жүйеде жоқ нәрсе
 
-Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: radio, dropdown/select, кесте, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye иконкалары.
+Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: dropdown/select, кесте, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye иконкалары.
 
 ## Экран құрылымы
 
