@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.0
+- **DatePicker** енді COMPONENT_SET: Surface=Card|None. None — фонсыз, жиексіз, padding 0 (карточка ішінде). Key өзгерді: `82ddeb44d3a13cbfaf9499f91ec272e27eeec28f` (бұрынғы `2f4b66fd…` — енді Surface=Card варианты).
+- Key screens: «Сабақ жоспарлау» экрандарында күн тізімі DatePicker-мен ауыстырылды (mobile — Card, desktop — None).
+
 ## 0.11.0
 - Жаңа компоненттер **DatePicker** (Month; 5×7 тор, апта дүйсенбіден) және **DateCell** (State=Default|Hover|Today|Selected|Disabled|Empty, Day); ұяшық басу аймағы `control/m`; жеке беті және Docs. Барлығы 28 компонент.
 - Жаңа иконка **Arrows / Chevron Left** (Chevron Right айнасы). Барлығы 30.

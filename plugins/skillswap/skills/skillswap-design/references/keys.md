@@ -41,7 +41,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 | ProgressBar | SET | `c55280dc5d9d845946a2436b756231bf7304ec70` | 77:44 |
 | VideoPlayer | SET | `c46355af9f1ce5bf0408b241bee6d70f24455bf5` | 86:39 |
 | MessageBubble | SET | `a9e69d52acade4452801df8dd949c073990de482` | 99:5064 |
-| DatePicker | COMPONENT | `2f4b66fd73978e2076e29dbff0b0fb5cc76065ec` | 110:26 |
+| DatePicker | SET | `82ddeb44d3a13cbfaf9499f91ec272e27eeec28f` | 111:5864 |
 | DateCell | SET | `80d548564d28b6c4306e44b729115c5048e6cb83` | 110:21 |
 | ReviewCard | COMPONENT | `c71c13072be50ffcbfadfa2561cd61b10bf472f7` | 34:122 |
 | ProfileCard | SET | `f27f339ef2937e654b692dd5df4adb9f22c5eee4` | 17:138 |
@@ -269,8 +269,9 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 
 ## DatePicker
 
-- Key: `2f4b66fd73978e2076e29dbff0b0fb5cc76065ec` (COMPONENT)  
-- Node id: `110:26`  
+- Key: `82ddeb44d3a13cbfaf9499f91ec272e27eeec28f` (SET)  
+- Node id: `111:5864`  
+- Варианттар: Surface=Card|None. Card — өз карточкасы (surface/card, border/default, radius/16, padding space/8 × space/12). None — фонсыз, жиексіз, padding 0: карточканың не панельдің ішінде қолдан (карточка ішінде карточка болмасын).  
 - Қашан: Ай күнтізбесінен күн таңдау (сабақ жоспарлау). Ені FILL (mobile 328, ұяшық 44×44; desktop ұяшық биіктігі 40). Апта дүйсенбіден басталады (Дс…Жс).  
 - Қасиеттер: Month (TEXT)="Желтоқсан 2026"  
 - Ішінде: header (prev — Arrows / Chevron Left, next — Arrows / Chevron Right, басу аймағы `control/m`), weekdays, days (5 апта × 7 DateCell). Басқа айға: Month мәтінін және әр DateCell-дің Day/State-ін өзгерт; 6 апталық айға бір қатар қос (week 5 клоны).
