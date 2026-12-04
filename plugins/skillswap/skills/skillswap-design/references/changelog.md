@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+- CourseCard: `body` FILL, `meta` FILL (үш вариантта). Әдепкі биіктік өзгермеді (370), бірақ карточка қатарда созылса, баға мен «Сатып алу» түбіне тартылады.
+- Key screens: Desktop / Courses карточкалары қатарда бірдей биіктікте. Курс карточкаларындағы Avatar-да автордың өз әріптері тұр («AK» орнына).
+
 ## 0.3.0
 - Desktop нұсқасы: NavBar, NavLink, `size/content-max`, `size/sidebar`, `size/aside`, `size/form`, `size/narrow` токендері.
 - Hover/Pressed анимациясы компоненттерде (Button, Input, ProfileCard, CourseCard, NavLink), `Elevation/*` effect стильдері.

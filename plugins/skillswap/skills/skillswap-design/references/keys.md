@@ -152,7 +152,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 
 - Key: `2294f52aa90bce0aaf5d44632c170c55105dee22` (SET)  
 - Node id: `18:180`  
-- Қашан: Курс карточкасы.  
+- Қашан: Курс карточкасы. Қатарда биіктігін FILL қойсаң, бос орынды meta алады да, баға мен батырма карточканың түбіне тартылады.  
 - Варианттар: State=Default|Hover|Pressed  
 - Қасиеттер: Title (TEXT); Author (TEXT); Lessons (TEXT); Rating (TEXT); Price (TEXT)
 
