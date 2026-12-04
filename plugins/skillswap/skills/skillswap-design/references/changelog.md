@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.16.0
+- Жаңа компонент **Toast** (31-ші): Type=Success|Error|Info; Message, Action, Show Action, Show Close; ені 328 (FILL), хабар жолға бөлінеді; Elevation/Card hover көлеңкесі. Жеке беті және Docs.
+- SKILL.md: каталогқа Toast; «жоқ» тізімінен toast алынды.
+- Key screens: Desktop Matches / Send proposal сүзгісінде «Тек онлайн» Switch орнына Checkbox топтары (Формат, Деңгей).
+
 ## 0.15.0
 - Жаңа компонент **Checkbox** (30-шы): Checked=Off|On|Indeterminate × State=Default|Hover|Disabled; Label, Show Label; ені 320 (FILL), жапсырма жолға бөлінеді; басқанда On↔Off. Жеке беті және Docs.
 - Жаңа токендер: `radius/4` = 4 (Radius), `size/checkbox` = 20 (Size).

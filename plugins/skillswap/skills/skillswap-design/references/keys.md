@@ -1,6 +1,6 @@
 # Компоненттер: кілттер және қасиеттер
 
-Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 30 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
+Файл: SkillSwap Design System, fileKey `wovPgJOJ5aBCrXk2lVTO3q`. Барлығы 31 (Spinner, ReviewCard, Header, OnboardingSlide — жалғыз COMPONENT, қалғаны COMPONENT_SET).
 
 ## Қалай қою керек
 
@@ -56,6 +56,7 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 | NavBar | SET | `bd66f91fb54cdc6c5ceae35fe7161306b024418e` | 48:164 |
 | SegmentedControl | SET | `da13554d21ae24ff4ba6c5aec7a0832a6003326d` | 22:126 |
 | Modal | SET | `ea785e21ce8416c04ee179e9da7a66ba0b1edfab` | 20:88 |
+| Toast | SET | `40737d622aeda8d2bea4ab991413c8a98b30fb6d` | 121:36 |
 | ResultState | SET | `11c28378fb75cf3cc91d4f1e6ed56223776a5e17` | 34:24 |
 | OnboardingSlide | COMPONENT | `daa2961aa4827877ffd0e205f38000ac0ee3f447` | 35:15 |
 
@@ -305,3 +306,13 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 - Варианттар: Checked=Off|On|Indeterminate; State=Default|Hover|Disabled. Hover — тек desktop. Басқанда On↔Off (Indeterminate → Off), CHANGE_TO, Smart Animate 0.2 с.  
 - Қасиеттер: Label (TEXT)="Онлайн сабақтар"; Show Label (BOOL)=true  
 - Қорап: `size/checkbox` (20), `radius/4`. Off — `surface/card` + `border/strong` 1.5; On/Indeterminate — `accent/default` + Actions / Check | Actions / Minus (Icon Context=OnAccent); Disabled — `surface/sunken`/`text/disabled`. Контраст (жиек/фон): Light 4.8:1, Dark 3.7:1; accent Dark 3.4:1.
+
+## Toast
+
+- Key: `40737d622aeda8d2bea4ab991413c8a98b30fb6d` (SET)  
+- Node id: `121:36`  
+- Қашан: Әрекеттен кейінгі қысқа хабар (сақталды, жіберілді, қате). Mobile: экран астында, TabBar не бекітілген панель үстінде, ені FILL, шеттен `layout/page-padding`. Desktop: оң жақ төменгі бұрыш, ені `size/form`. Бір уақытта бір toast. Шешім/растау — Modal; толық экранды нәтиже — ResultState.  
+- Варианттар: Type=Success|Error|Info  
+- Қасиеттер: Message (TEXT)="Сабақ жоспарланды"; Action (TEXT)="Болдырмау"; Show Action (BOOL)=true; Show Close (BOOL)=true  
+- Анатомия: icon (`size/avatar-s` шеңбер: `status/success-subtle` | `status/error-subtle` | `accent/subtle`; Icon Context Success | Error | Accent; Actions / Check | Actions / Close | Social / Bell) → Message (Body/S, жолға бөлінеді) → Action (Label/M, `text/accent`) → close (Actions / Close, басу аймағы `control/m`). Фон `surface/card`, `border/default`, `radius/16`, көлеңке Elevation/Card hover.  
+- Ескерту: Error иконкасы (Close) жабу батырмасымен бірдей — жүйеде Alert иконкасы жоқ.

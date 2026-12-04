@@ -1,6 +1,6 @@
 ---
 name: skillswap-design
-description: "v0.15.0 — SkillSwap платформасының Figma дизайн-жүйесі: 30 компонент (Button, Input, Textarea, Checkbox, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, DatePicker, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+description: "v0.16.0 — SkillSwap платформасының Figma дизайн-жүйесі: 31 компонент (Button, Input, Textarea, Checkbox, Toast, карточкалар, TabBar/NavBar, Modal, ListItem, ProgressBar, VideoPlayer, MessageBubble, DatePicker, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
 ---
 # SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
@@ -58,6 +58,7 @@ description: "v0.15.0 — SkillSwap платформасының Figma диза�
 | Mobile экран тақырыбы | Header | Show Back=true |
 | Desktop навигация | NavBar | Active=… |
 | Растау / хабарлама | Modal | Layout=Dialog |
+| Әрекеттен кейінгі қысқа хабар (сақталды, жіберілді, қате) | Toast | Type=Success / Error / Info; mobile — ені FILL, панель үстінде; desktop — оң жақ төменгі бұрыш, ені `size/form` |
 | Таңдау, форма (төменнен) | Modal | Layout=Sheet |
 | Толық экранды нәтиже (сәтті, қате, жүктелу) | ResultState | Type=Success / Error / Loading |
 | Онбординг | OnboardingSlide + PageDots | Step=1…3 |
@@ -65,7 +66,7 @@ description: "v0.15.0 — SkillSwap платформасының Figma диза�
 
 ## Жүйеде жоқ нәрсе
 
-Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: radio, dropdown/select, кесте, toast, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye иконкалары.
+Жетпейтін компонентті фреймнен жинама. Не жетпейтінін атап, ең жақынын ұсын. Қазір жоқ: radio, dropdown/select, кесте, таңдалған/таңдалмаған чип күйі (уақытша: Teach = таңдалған, Neutral = таңдалмаған), Settings/Heart/Eye иконкалары.
 
 ## Экран құрылымы
 
