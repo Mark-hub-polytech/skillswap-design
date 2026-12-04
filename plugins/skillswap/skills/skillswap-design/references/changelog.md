@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0
+- Input: жаңа `State=Success` варианты (M, L). Жиек пен helper `status/success`, Light/Dark екеуінде тексерілді. Күйлер қатары: Default, Hover, Focus, Error, Success, Disabled.
+- Key screens: Checkout (mobile, desktop) промокод өрісі Success күйінде. Mobile Checkout бекітілген төменгі панельге көшірілді.
+
 ## 0.3.2
 - SKILL.md: «Бекітілген төменгі панель» үлгісі (800 вьюпорт, absolute + `numberOfFixedChildren`, токенді `buy-bar-spacer`) және `scrollBehavior` жоқ екені туралы ескерту.
 - Key screens: Screen / Course detail осы үлгіге көшірілді; mobile-ға «Пікірлер», desktop-қа «Не үйренесің» қосылды, аватар әріптері түзетілді.

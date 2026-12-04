@@ -64,8 +64,8 @@ Instance-тың мәтін қасиетінің әдепкісі барлық в
 
 - Key: `5a856ff14780976849e2b24891e4d5271b6ec80f` (SET)  
 - Node id: `7:66`  
-- Қашан: Бір жолды мәтін енгізу. Іздеу өрісі: Show Label=false, Show Helper=false, Show Icon Left=true + Actions / Search.  
-- Варианттар: Size=M|L; State=Default|Focus|Error|Disabled|Hover  
+- Қашан: Бір жолды мәтін енгізу. Іздеу өрісі: Show Label=false, Show Helper=false, Show Icon Left=true + Actions / Search. Success — мән қабылданды (промокод, тексерілген код): жиек пен helper `status/success`, helper мәтінін өзің жаз.  
+- Варианттар: Size=M|L; State=Default|Focus|Error|Success|Disabled|Hover  
 - Қасиеттер: Label (TEXT)="Label"; Value (TEXT)="Placeholder"; Helper (TEXT)="Helper text"; Show Label (BOOL)=true; Show Helper (BOOL)=true; Show Icon Left (BOOL)=false; Icon Left (SWAP)=Form / Mail
 
 ## Avatar
