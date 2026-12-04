@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.0
+- **Textarea:** жаңа вариант осі Rows=3|1 (12 вариант). Rows=1 — min `control/m`, padding `space/8`, бір жолдан басталып өседі. Әдепкі Rows=3, бар instance-тар өзгермейді.
+- Key screens: чат өрісі (mobile, desktop) Rows=1; mobile panel 77 px-ке қайтты, spacer `control/m`.
+- SKILL.md: чат үлгісінде Rows=1.
+
 ## 0.13.1
 - **Textarea:** жаңа қасиет Show Footer (BOOL, true) — Helper мен Counter жолын толық жасырады.
 - Key screens: «Пікір жазу», «Сабақ жоспарлау» (Ескертпе) және чат (mobile, desktop) өрістері Textarea-ға ауыстырылды.
