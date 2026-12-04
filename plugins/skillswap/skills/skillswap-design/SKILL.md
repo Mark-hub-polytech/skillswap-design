@@ -1,6 +1,6 @@
 ---
 name: skillswap-design
-description: "v0.3.1 — SkillSwap платформасының Figma дизайн-жүйесі: 23 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
+description: "v0.3.2 — SkillSwap платформасының Figma дизайн-жүйесі: 23 компонент (Button, Input, карточкалар, TabBar/NavBar, Modal, ListItem, ResultState…), Theme (Light/Dark) және Platform (Mobile/Desktop) модалары, токендер, иконкалар. Use when building any screen, form, list, card, modal, onboarding, profile, course, swap request, checkout, settings or mobile/desktop layout in the SkillSwap Figma file or any file that uses its library; when choosing a component, color, size, icon or token; when reviewing a mockup for consistency or adding hover/prototype interactions. Экран, форма, профиль, курс, айырбас сұрауы, төлем, баптау, мобильді не desktop макет жасағанда, компонент не токен таңдағанда қолдан. Собери экран SkillSwap в Figma."
 ---
 # SkillSwap дизайн-жүйесі: макетті қалай жинау керек
 
@@ -66,6 +66,8 @@ description: "v0.3.1 — SkillSwap платформасының Figma дизай
 
 **Desktop (1440):** түбірлік фрейм (Light, Desktop) → NavBar (FILL) → main (padding `layout/page-padding`) → content (ені `size/content-max` = 1200, gap `space/24`). Бүйір панель `size/sidebar`, оң жақ панель `size/aside`, кіру формасы `size/form`, тар баған `size/narrow`. Карточкаларды қатарға FILL ені және `space/24` gap-пен қой.
 
+**Бекітілген төменгі панель (mobile: Сатып алу, Checkout, Жіберу):** түбірлік фрейм биіктігі 800 FIXED, `clipsContent=true`, `overflowDirection="VERTICAL"` (контент Hug, вьюпорт ішінде айналады). Панель түбірдің **соңғы** баласы: `layoutPositioning="ABSOLUTE"`, ені экранға тең, `y = 800 − биіктігі`, `constraints={horizontal:"STRETCH", vertical:"MAX"}`, ал түбірге `numberOfFixedChildren = 1`. Панельдің орнына ағымда `buy-bar-spacer` қой: auto-layout, `fills=[]`, padding top/bottom `layout/page-padding`, ішінде биіктігі `control/l` мөлдір тіктөртбұрыш. Spacer болмаса, айналдыру соңында соңғы блокты панель жабады. Canvas-та тек 800 px көрінеді, толық айналым Present режимінде. TabBar-ы бар негізгі экрандарда бұл үлгіні қолданба: оларда Hug ережесі қалады.
+
 **Модал:** экранның көшірмесінің үстіне scrim (`text/primary`, 50% мөлдірлік, absolute, бүкіл экран) және Modal instance (absolute). Overlay параметрлері plugin API-да оқуға ғана, сондықтан жеке экран жасалады.
 
 **Нәтиже/жүктелу:** ResultState-тың Title/Body мәтінін әрбір instance-та өзің орнат (әдепкі мән барлық вариантқа ортақ).
@@ -85,6 +87,7 @@ description: "v0.3.1 — SkillSwap платформасының Figma дизай
 - Variant ішіндегі `clone()` жиынтыққа түспейді. Клонды `componentSet.appendChild()` қылып, қасиет байланыстарын (`componentPropertyReferences`) қайта орнат.
 - Жасырын (visible=false) instance ішкі қабаттарын `findAll` көрсетпейді. Иконкаларды түсті мода арқылы бер.
 - Hug ата-анадағы `FILL` балалар биіктікті 800/900-де қатырады. Ұзын экранда контентті Hug ет.
+- `scrollBehavior` қасиеті plugin API-да жоқ: бекітуді тек `numberOfFixedChildren` береді, ол түбірдің соңғы N баласына әсер етеді.
 - Бір скрипттегі қате барлық өзгерісті кері қайтарады (транзакция).
 - Экранда мәтін қасиеттерін `Object.keys(inst.componentProperties).find(k => k.startsWith("Label#"))` арқылы тап.
 
