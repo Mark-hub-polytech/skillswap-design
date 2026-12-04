@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.6.1
+- VideoPlayer: экран фоны `surface/accent-subtle` → `surface/sunken`. Dark-та Play батырмасының фонмен контрасты 1,92:1 → 2,7:1 (Light 5,19:1); ақ Play белгісі мен батырма 5,7:1.
+
 ## 0.6.0
 - Жаңа компонент **VideoPlayer** (25-ші): State=Paused|Loading, экран 16:9 бекітілген (`surface/accent-subtle`), Play батырмасы `accent/default` + `size/avatar-m`, басқару жолағы: Play иконкасы, Time (Caption), ішкі ProgressBar; жеке беті және Docs. Playing күйі жоқ: Pause иконкасы жоқ.
 - Key screens: жаңа «Lesson» экраны (mobile, desktop): VideoPlayer, сабақ жоспары, курс мазмұны (desktop), бекітілген «Сабақты аяқтау».
